@@ -10,6 +10,6 @@
     "check": "node scripts/check-syntax.mjs && python3 scripts/test-carry.py"
   },
   "devDependencies": {
-    "@playwright/test": "1.56.1"
+    "@playwright/test": "^1.63.0"
   }
 }

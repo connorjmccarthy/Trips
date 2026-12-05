@@ -9,7 +9,7 @@
       "USD": 0.65,
       "CAD": 0.9439
     },
-    "updatedAt": "2026-12-05T01:25:07Z",
+    "updatedAt": "2026-12-05T01:32:05Z",
     "version": 1,
     "about": "Solo trip in two halves. JAPAN 8 to 17 Feb, Plan B (no skiing): Osaka, Koyasan, Takayama, Shirakawa-go and Hirayu Onsen, finishing with a night in Tokyo. CANADA 17 to 23 Feb: six nights in Banff with four ski days across Sunshine, Lake Louise and Norquay. Home Thu 25 Feb. All five flights booked: JQ815 and the Business Classic Reward out on 8 Feb, WestJet WS81 Narita to Calgary on the 17th, and American AA1973 plus AA7 home on points from the 23rd. The old QF80 to Melbourne was cancelled to make room for Canada.",
     "seedIds": {
@@ -44,7 +44,6 @@
         "ck5c",
         "ck6b",
         "ck6c",
-        "ck7",
         "ck8b",
         "ck8",
         "ck9",
@@ -170,7 +169,6 @@
         "s-b3"
       ],
       "budget": [
-        "bg1",
         "bg2",
         "bg0",
         "bg20",
@@ -435,10 +433,10 @@
           "id": "a1",
           "time": "06:00",
           "type": "transfer",
-          "title": "Drive Gympie → Brisbane Airport",
+          "title": "Lift to Brisbane Airport",
           "status": "planned",
-          "location": "Bruce Hwy, ~167 km, about 1h45",
-          "notes": "Book AIRPARK online beforehand (free shuttle every 10-15 min to the domestic terminal). Leaving at 6 puts you at the terminal by ~8:00. Jetstar check-in opens 2 h before and bag drop closes 40 min before departure (9:05), so 8:00-8:15 is the target.",
+          "location": "Gympie → BNE, Bruce Hwy, about 167 km and 1h45",
+          "notes": "Being dropped off rather than parking, which saves about A$220 of long-stay over eighteen days and is the whole reason that line is gone from the budget. Aim to be kerbside by 07:45 for the 09:45 Jetstar: that is two hours, which is more than a domestic flight needs, but the Bruce Highway on a Monday morning is the variable here, not the airport. DOMESTIC TERMINAL, not international. Say thank you properly, because they are doing this twice.",
           "placeId": "p2"
         },
         {
@@ -2686,10 +2684,10 @@
           "id": "r2",
           "time": "08:15",
           "type": "transfer",
-          "title": "AIRPARK shuttle to the car, then drive to Gympie",
+          "title": "Picked up, then home to Gympie",
           "status": "planned",
           "location": "BNE → Gympie, about 1h45",
-          "notes": "Eighteen days and a 14-hour flight behind you. Coffee and something to eat before you touch the car, not after."
+          "notes": "No car to collect and no shuttle to find, so walk straight out to the kerb. Tell them the real arrival time the week before, and again if the flight shifts: AA7 is a fourteen hour sector and lands at 06:30, so they are leaving Gympie around 04:30 to meet you. Eighteen days and a long night behind you, so buy them breakfast on the way home rather than falling asleep in the passenger seat."
         }
       ]
     }
@@ -2825,7 +2823,7 @@
             "points": 9200,
             "pointsTaxAud": 58,
             "status": "skip",
-            "notes": "Recommended. Park at BNE AIRPARK (A$109 for 8 days). With QF62 landing at BNE on the way home, this is the cheapest and simplest overall. 11:30 Queensland time → ~2:05pm Sydney time (AEDT): 4+ hours of buffer and lounge. Any QF flight landing before 3pm Sydney time works."
+            "notes": "NOT TAKEN, and the reasoning behind it has since expired twice over: it assumed parking at Brisbane, which is no longer happening because you are being dropped off, and it assumed QF62 home to Brisbane, which was replaced first by the Melbourne flight and then by the Dallas routing out of Calgary. Kept for the record. 11:30 Queensland time → ~2:05pm Sydney time (AEDT): 4+ hours of buffer and lounge. Any QF flight landing before 3pm Sydney time works."
           },
           {
             "id": "opt-qf-mcy",
@@ -4139,22 +4137,13 @@
   ],
   "budget": [
     {
-      "id": "bg1",
-      "category": "Parking",
-      "label": "Brisbane Airport AIRPARK, 18 days",
-      "amount": 220,
-      "currency": "AUD",
-      "status": "estimate",
-      "notes": "8 to 25 February. Was 9 days and A$119 before Canada went in. A$99 a week plus about A$10 a day. Book online; sometimes cheaper than the drive-up rate."
-    },
-    {
       "id": "bg2",
       "category": "Transport",
-      "label": "Fuel Gympie ↔ Brisbane Airport",
-      "amount": 65,
+      "label": "Fuel for whoever drives you, if you cover it",
+      "amount": 130,
       "currency": "AUD",
-      "status": "estimate",
-      "notes": "~167 km each way."
+      "status": "idea",
+      "notes": "You are being dropped off on the 8th and picked up on the 25th, so there is no parking to pay for. What there is instead is somebody doing the Gympie to Brisbane run twice over, about 167 km each way and roughly four legs in total. Not your cost unless you make it one, which is why this sits as an idea rather than a plan. Filling their tank and buying lunch on the 25th is the decent thing and is what this figure is for."
     },
     {
       "id": "bg0",
@@ -4330,13 +4319,6 @@
       "group": "Before you go",
       "text": "Check in online for QF481 the day before (24 h out) so Sydney is bag-drop only",
       "due": "2027-02-07"
-    },
-    {
-      "id": "ck7",
-      "group": "Points and bookings",
-      "text": "Book Brisbane AIRPARK for 8 to 25 Feb, which is EIGHTEEN days now, not ten",
-      "due": "2026-12-12",
-      "notes": "Adding Canada doubled this without anyone noticing. The car sits at Brisbane from the morning of 8 February until you land back at 06:30 on Thursday 25 February, which is 18 days rather than the 9 or 10 the old booking assumed. At roughly A$99 a week plus A$10 a day that is about A$220, not A$119. Book online, and check the return date twice: an undershoot means paying the drive-up rate for the overrun, which is the expensive way to get it wrong."
     },
     {
       "id": "ck8b",
@@ -4715,7 +4697,7 @@
       "town": "Brisbane",
       "lat": -27.3842,
       "lng": 153.1175,
-      "notes": "AIRPARK long stay, free shuttle."
+      "notes": "Being dropped off and collected, so no parking. Free shuttle."
     },
     {
       "id": "p3",
@@ -5165,13 +5147,15 @@
     },
     {
       "id": "q3",
-      "question": "Park at Brisbane or Sunshine Coast?",
-      "why": "Decided by the booking: JQ815 departs Brisbane, and QF62 lands there. AIRPARK for 8-16 Feb.",
+      "question": "Park at Brisbane, or get a lift?",
+      "why": "Settled, and in the best way: you are being dropped off on the 8th and collected on the 25th, so there is no parking at all. That matters more than it used to, because adding Canada took the trip from ten days to eighteen and long-stay parking had gone from about A$119 to about A$220. The cost is now somebody else making the Gympie run twice, which is worth a tank of fuel and breakfast on the way home.",
       "options": [
-        "Brisbane (booked)"
+        "Lift both ways (chosen)",
+        "AIRPARK long stay, about A$220",
+        "Drive and park at the Sunshine Coast"
       ],
-      "recommendation": "Brisbane.",
-      "answer": "Ok sounds good. JQ815 booked 8 Feb 09:45.",
+      "recommendation": "Lift, obviously, now that it is offered.",
+      "answer": "Being dropped off and picked up. No parking cost.",
       "resolved": true
     },
     {

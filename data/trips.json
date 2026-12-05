@@ -40,14 +40,14 @@
     },
     {
       "id": "japan",
-      "name": "Japan 2027",
+      "name": "Japan + Banff 2027",
       "short": "Japan",
       "ico": "🗾",
       "mark": "雪",
       "file": "data/trip.json",
       "vault": "data/vault.enc",
       "start": "2027-02-08",
-      "end": "2027-02-17",
+      "end": "2027-02-25",
       "shared": false
     },
     {

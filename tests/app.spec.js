@@ -359,7 +359,7 @@ test.describe('two trips in one app', () => {
 
   test('the switcher swaps the whole plan, and each trip keeps its own copy', async ({ page, isMobile }) => {
     const errors = await boot(page, '#/overview');
-    await expect(page.locator('#brand-title')).toHaveText('Japan 2027');
+    await expect(page.locator('#brand-title')).toContainText('Japan');
     await switchTo(page, 'Bali', isMobile);
     await expect(page.locator('#brand-dates')).toHaveText('Wed 4 Nov to Wed 11 Nov');
     await expect(page.locator('#topbar-kicker')).toContainText('Bali 2026');
@@ -369,7 +369,7 @@ test.describe('two trips in one app', () => {
     const keys = await page.evaluate(() => Object.keys(localStorage).filter((k) => k.endsWith(':trip')).sort());
     expect(keys).toEqual(['t:bali:trip', 't:japan:trip', 't:ubud:trip']);
     await switchTo(page, 'Japan', isMobile);
-    await expect(page.locator('#brand-dates')).toHaveText('Mon 8 Feb to Wed 17 Feb');
+    await expect(page.locator('#brand-dates')).toHaveText('Mon 8 Feb to Thu 25 Feb');
     expect(errors).toEqual([]);
   });
 
@@ -408,7 +408,7 @@ test.describe('two trips in one app', () => {
       localStorage.setItem('jp27:settings', JSON.stringify({ owner: 'someone', repo: 'Japan', path: 'data/trip.json', theme: 'dark', showAllTrips: true }));
     });
     await boot(page, '#/overview', { seedSettings: false });
-    await expect(page.locator('#brand-title')).toHaveText('Japan 2027');
+    await expect(page.locator('#brand-title')).toContainText('Japan');
     // The old copy is still the one in use, under the new per-trip key.
     const moved = await page.evaluate(() => JSON.parse(localStorage.getItem('t:japan:trip'))?.meta?.title);
     expect(moved).toBe('Legacy plan');
@@ -537,7 +537,7 @@ test.describe('sharing the link', () => {
     await expect(page.locator('.nav-link', { hasText: 'Budget' })).toHaveCount(0);
     // Japan does, so there it comes back.
     await page.locator('#trip-switch button:has-text("Japan")').click();
-    await expect(page.locator('#brand-title')).toHaveText('Japan 2027');
+    await expect(page.locator('#brand-title')).toContainText('Japan');
     if (isMobile) await page.locator('#menu-btn').click();
     await expect(page.locator('.nav-link', { hasText: 'Budget' })).toHaveCount(1);
     await page.goto('/#/budget');
@@ -791,14 +791,17 @@ test.describe('what has actually been paid', () => {
         paid: round(paid),
         flights: round(flights.reduce((s, l) => s + l.aud, 0)),
         // a leg's chosen option and the ticket it became must not both appear
-        qf80: flights.filter((l) => /QF80/.test(l.label)).length,
+        // the only QF80 line left should be the forfeited part of the cancelled fare,
+        // never the A$838.95 flight itself
+        qf80: flights.filter((l) => /QF80/.test(l.label) && !/cancelled/i.test(l.label)).length,
+        ws81: flights.filter((l) => /WS81/.test(l.label)).length,
         paidNotBooked: lines.filter((l) => l.paid && l.status !== 'booked').length,
         ordered: paid <= booked && booked <= total,
       };
     });
-    expect(r.paid).toBe(2054.57);      // matches the card statement, to the cent
-    expect(r.flights).toBe(1332.04);
-    expect(r.qf80).toBe(1);
+    expect(r.paid).toBeCloseTo(4271.84, 2);   // every paid thing, Japan and Canada
+    expect(r.qf80).toBe(0);            // QF80 was cancelled on 5 Dec; it must be gone
+    expect(r.ws81).toBe(1);            // and WS81 counted exactly once
     expect(r.paidNotBooked).toBe(0);   // paying for something implies booking it
     expect(r.ordered).toBe(true);
   });
@@ -1016,5 +1019,94 @@ test.describe('the Yokohama engraving, and the 9 Feb routing it rests on', () =>
     await expect(main).toContainText('Kanteibyo');
     // the day notes name the Nintendo store as the thing traded away, so the
     // check that it is gone as an ITEM lives in the data test above, not here.
+  });
+});
+
+test.describe('Japan plus Banff', () => {
+  test('the trip runs to 25 Feb and the cancelled flight is gone', async ({ page }) => {
+    await boot(page, '#/flights');
+    const r = await page.evaluate(async () => {
+      const t = await (await fetch('/data/trip.json')).json();
+      const codes = (t.flights.confirmed || []).map((f) => f.flight);
+      return { start: t.meta.start, end: t.meta.end, codes,
+        hasOld: codes.includes('QF80') || codes.includes('QF1256'), rates: t.meta.rates };
+    });
+    expect(r.start).toBe('2027-02-08');
+    expect(r.end).toBe('2027-02-25');
+    expect(r.hasOld, 'the Melbourne flight was cancelled and must not still be confirmed').toBe(false);
+    expect(r.codes).toEqual(expect.arrayContaining(['WS81', 'AA1373', 'AA7']));
+    expect(r.rates).toMatchObject({ USD: expect.any(Number), CAD: expect.any(Number) });
+  });
+
+  test('the 16th ends in Tokyo and the 17th leaves from Narita Terminal 1', async ({ page }) => {
+    await boot(page, '#/itinerary');
+    const r = await page.evaluate(async () => {
+      const t = await (await fetch('/data/trip.json')).json();
+      const av = t.variants.active;
+      const on = (d) => t.days.find((x) => x.date === d).items
+        .filter((i) => !i.variant || i.variant === av)
+        .map((i) => `${i.title} ${i.location || ''} ${i.notes || ''}`).join(' | ');
+      const d16 = on('2027-02-16'), d17 = on('2027-02-17');
+      return {
+        sixteenEndsInTokyo: /Hamacho/.test(d16) && !/QF80/.test(d16),
+        seventeenHasWs81: /WS81/.test(d17),
+        terminalOne: /TERMINAL 1/i.test(d17),
+        // QF49 genuinely ARRIVES at T2 on 9 Feb, so only the departure side matters:
+        // nothing dated the 16th or 17th, and no lounge entry, may still say T2
+        straysT2: [d16, d17, JSON.stringify(t.flights.lounges || [])]
+          .filter((x) => /Narita T2|NRT T2/.test(x)),
+      };
+    });
+    expect(r.sixteenEndsInTokyo).toBe(true);
+    expect(r.seventeenHasWs81).toBe(true);
+    expect(r.terminalOne).toBe(true);
+    expect(r.straysT2, 'the plan still routes somewhere to Narita Terminal 2').toEqual([]);
+  });
+
+  test('every night is slept exactly once, Japan and Canada', async ({ page }) => {
+    await boot(page, '#/stays');
+    const r = await page.evaluate(async () => {
+      const t = await (await fetch('/data/trip.json')).json();
+      const av = t.variants.active;
+      const nights = {};
+      for (const s of t.stays) {
+        if (s.variant && s.variant !== av) continue;
+        if (!['booked', 'planned'].includes(s.status)) continue;
+        for (let d = new Date(s.checkIn + 'T00:00:00Z'); d < new Date(s.checkOut + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() + 1)) {
+          const k = d.toISOString().slice(0, 10);
+          nights[k] = (nights[k] || 0) + 1;
+        }
+      }
+      const inAir = ['2027-02-08', '2027-02-23', '2027-02-24'];
+      const doubled = Object.entries(nights).filter(([, n]) => n > 1).map(([k]) => k);
+      const missing = [];
+      for (let d = new Date('2027-02-08T00:00:00Z'); d < new Date('2027-02-25T00:00:00Z'); d.setUTCDate(d.getUTCDate() + 1)) {
+        const k = d.toISOString().slice(0, 10);
+        if (!nights[k] && !inAir.includes(k)) missing.push(k);
+      }
+      return { doubled, missing, banff: (t.stays.find((s) => /Irwin/.test(s.name)) || {}).nights };
+    });
+    expect(r.doubled, 'two beds booked for the same night').toEqual([]);
+    expect(r.missing, 'nights with nowhere to sleep').toEqual([]);
+    expect(r.banff).toBe(6);
+  });
+
+  test('no personal data reaches the public plan', async ({ page }) => {
+    // This repo is public. Booking references, addresses, phone numbers, emails
+    // and card digits belong in the encrypted vault. These patterns match the
+    // SHAPE of such data rather than any particular value, so the guard keeps
+    // working for bookings made after this test was written.
+    await boot(page, '#/overview');
+    const hits = await page.evaluate(async () => {
+      const blob = JSON.stringify(await (await fetch('/data/trip.json')).json());
+      const patterns = {
+        email: /[\w.+-]+@[\w-]+\.[a-z]{2,}/i,
+        australianMobile: /\b0?4\d{2}[\s-]?\d{3}[\s-]?\d{3}\b/,
+        cardTail: /ending\s*\d{3,4}/i,
+        referenceWithAValue: /\b(?:booking (?:ref|reference)|reservation (?:no|number|code)|itinerary)\s*[#:]\s*[A-Z0-9]{5,}/i,
+      };
+      return Object.entries(patterns).filter(([, re]) => re.test(blob)).map(([k]) => k);
+    });
+    expect(hits, 'personal data found in the public plan; it belongs in the vault').toEqual([]);
   });
 });

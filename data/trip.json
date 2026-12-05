@@ -9,9 +9,9 @@
       "USD": 0.65,
       "CAD": 0.9439
     },
-    "updatedAt": "2026-12-05T00:58:43Z",
+    "updatedAt": "2026-12-05T01:25:07Z",
     "version": 1,
-    "about": "Solo trip in two halves. JAPAN 8 to 17 Feb, Plan B (no skiing): Osaka, Koyasan, Takayama, Shirakawa-go and Hirayu Onsen, finishing with a night in Tokyo. CANADA 17 to 23 Feb: six nights in Banff with four ski days across Sunshine, Lake Louise and Norquay. Home Thu 25 Feb. All five flights booked: JQ815 and the Business Classic Reward out on 8 Feb, WestJet WS81 Narita to Calgary on the 17th, and American AA1373 plus AA7 home on points from the 23rd. The old QF80 to Melbourne was cancelled to make room for Canada.",
+    "about": "Solo trip in two halves. JAPAN 8 to 17 Feb, Plan B (no skiing): Osaka, Koyasan, Takayama, Shirakawa-go and Hirayu Onsen, finishing with a night in Tokyo. CANADA 17 to 23 Feb: six nights in Banff with four ski days across Sunshine, Lake Louise and Norquay. Home Thu 25 Feb. All five flights booked: JQ815 and the Business Classic Reward out on 8 Feb, WestJet WS81 Narita to Calgary on the 17th, and American AA1973 plus AA7 home on points from the 23rd. The old QF80 to Melbourne was cancelled to make room for Canada.",
     "seedIds": {
       "souvenirs": [
         "sv1",
@@ -2633,26 +2633,27 @@
           "status": "planned",
           "location": "YYC, US departures hall",
           "endTime": "13:30",
-          "notes": "THE THING TO GET RIGHT TODAY. Calgary has United States preclearance, so you clear American immigration and customs HERE, in Alberta, before you board. You need the ESTA, and the queue can be long. Check in with American, drop the bag, then go straight to preclearance rather than browsing. Once through you are in a sealed US-domestic area and you land at LAX as a domestic arrival, which is the one genuinely nice thing about this routing."
+          "notes": "THE THING TO GET RIGHT TODAY. Calgary has United States preclearance, so you clear American immigration and customs HERE, in Alberta, before you board. You need the ESTA, and the queue can be long. Check in with American, drop the bag, then go straight to preclearance rather than browsing. Once through you are in a sealed US-domestic area and you land at Dallas as a domestic arrival, which is the one genuinely nice thing about this routing."
         },
         {
           "id": "q4",
           "time": "13:54",
           "type": "flight",
-          "title": "AA1373 Calgary → Los Angeles",
+          "title": "AA1973 Calgary → Dallas Fort Worth",
           "status": "booked",
-          "location": "YYC → LAX",
+          "location": "YYC → DFW",
+          "endTime": "17:40",
           "notes": "BOOKED on points, with AA7, as one Qantas Classic Reward: 56,800 points plus C$297.62 for the pair. Operated by American Airlines. One checked bag included, through to Brisbane."
         },
         {
           "id": "q5",
-          "time": "21:45",
+          "time": "21:50",
           "type": "flight",
-          "title": "AA7 Los Angeles → Brisbane",
+          "title": "AA7 Dallas Fort Worth → Brisbane",
           "status": "booked",
-          "location": "LAX → BNE",
+          "location": "DFW → BNE",
           "endTime": "06:30",
-          "notes": "The long one home. Same booking as AA1373. You leave on Tuesday night and land on THURSDAY MORNING, because the date line takes Wednesday off you entirely. 24h36 from Calgary door to door."
+          "notes": "The long one home, and one of the longest flights American operates. Same booking as AA1973, with 4h10 at Dallas between them: you arrive domestic and leave international, so it is a Skylink hop between terminals but all airside. Same booking as AA1973. You leave on Tuesday night and land on THURSDAY MORNING, because the date line takes Wednesday off you entirely. 24h36 from Calgary door to door."
         }
       ]
     },
@@ -2742,14 +2743,14 @@
         "paid": true
       },
       {
-        "id": "aa1373",
-        "flight": "AA1373",
+        "id": "aa1973",
+        "flight": "AA1973",
         "from": "Calgary",
-        "to": "Los Angeles",
+        "to": "Dallas Fort Worth",
         "date": "2027-02-23",
         "arrDate": "2027-02-23",
         "dep": "13:54",
-        "arr": "",
+        "arr": "17:40",
         "cabin": "Economy (Classic Reward)",
         "duration": "",
         "cashAud": 315.18,
@@ -2759,15 +2760,15 @@
       {
         "id": "aa7",
         "flight": "AA7",
-        "from": "Los Angeles",
+        "from": "Dallas Fort Worth",
         "to": "Brisbane",
         "date": "2027-02-23",
         "arrDate": "2027-02-25",
-        "dep": "",
+        "dep": "21:50",
         "arr": "06:30",
         "cabin": "Economy (Classic Reward)",
         "duration": "24h36 total from Calgary",
-        "notes": "The transpacific leg home, operated by American Airlines, same Classic Reward booking as AA1373. Lands Brisbane 06:30 on THURSDAY 25 FEBRUARY, two calendar days after leaving Calgary, because the date line takes a day. One checked bag included. Booking reference in the Private vault."
+        "notes": "The transpacific leg home, operated by American Airlines, same Classic Reward booking as AA1973. Lands Brisbane 06:30 on THURSDAY 25 FEBRUARY, two calendar days after leaving Calgary, because the date line takes a day. One checked bag included. Booking reference in the Private vault."
       },
       {
         "id": "qf49",
@@ -2877,7 +2878,7 @@
         "id": "leg-home",
         "name": "Canada to home, Tue 23 Feb",
         "chosenOptionId": "opt-aa",
-        "notes": "BOOKED: AA1373 + AA7 out of Calgary on 23 Feb as a Qantas Classic Reward, 56,800 points plus C$297.62. This leg used to be Tokyo to home on QF80; that was cancelled on 5 Dec when Canada went in, refunded ¥62,570 of the ¥92,570 paid, so ¥30,000 stayed with Qantas. The old options are kept below for the record of why things were chosen.",
+        "notes": "BOOKED: AA1973 + AA7 out of Calgary on 23 Feb as a Qantas Classic Reward, 56,800 points plus C$297.62. This leg used to be Tokyo to home on QF80; that was cancelled on 5 Dec when Canada went in, refunded ¥62,570 of the ¥92,570 paid, so ¥30,000 stayed with Qantas. The old options are kept below for the record of why things were chosen.",
         "options": [
           {
             "id": "opt-qf62-econ",
@@ -2946,9 +2947,9 @@
           {
             "id": "opt-aa",
             "rank": 0,
-            "bookedAs": "aa1373",
-            "label": "AA1373 Calgary → Los Angeles + AA7 Los Angeles → Brisbane (BOOKED, Classic Reward)",
-            "route": "YYC → LAX → BNE",
+            "bookedAs": "aa1973",
+            "label": "AA1973 Calgary → Dallas Fort Worth + AA7 Dallas Fort Worth → Brisbane (BOOKED, Classic Reward)",
+            "route": "YYC → DFW → BNE",
             "date": "2027-02-23",
             "dep": "13:54",
             "arr": "06:30",
@@ -2958,7 +2959,7 @@
             "points": 56800,
             "pointsTaxAud": 315.18,
             "status": "booked",
-            "notes": "Economy Classic Reward, both sectors operated by American Airlines, one checked bag included. Lands Brisbane 06:30 on Thursday 25 February. Points balance after booking: 126,905. US preclearance happens at Calgary, so the ESTA is needed to board there, not at LAX."
+            "notes": "Economy Classic Reward, both sectors operated by American Airlines, one checked bag included. Lands Brisbane 06:30 on Thursday 25 February. Points balance after booking: 126,905. US preclearance happens at Calgary, so the ESTA is needed to board there, not on arrival in the States. 4h10 at Dallas between the two."
           },
           {
             "id": "opt-qf80",
@@ -4190,7 +4191,7 @@
       "amount": 68,
       "currency": "AUD",
       "status": "estimate",
-      "notes": "About US$40 for the ESTA, which you need because both home sectors touch Los Angeles and Calgary runs US preclearance, plus CAD 7 for the Canadian eTA. Official sites only."
+      "notes": "About US$40 for the ESTA, which you need because both home sectors touch the United States and Calgary runs US preclearance, plus CAD 7 for the Canadian eTA. Official sites only."
     },
     {
       "id": "bg3",
@@ -4315,7 +4316,7 @@
       "group": "Coming home",
       "text": "Calgary: clear US PRECLEARANCE before you board, so be at the airport by 12:15",
       "due": "2027-02-23",
-      "notes": "Calgary has United States preclearance, so you clear American immigration and customs in Alberta rather than at LAX. The queue can be long and missing it means missing the flight. Check in with American, drop the bag, then go straight through. Leave Banff on the 10:30 transfer. The upside: you land at LAX as a domestic arrival and walk straight to the Brisbane gate."
+      "notes": "Calgary has United States preclearance, so you clear American immigration and customs in Alberta rather than on arrival in the States. The queue can be long and missing it means missing the flight. Check in with American, drop the bag, then go straight through. Leave Banff on the 10:30 transfer. The upside: you land at Dallas as a domestic arrival at Dallas and have 4h10 to cross to the international terminal on the Skylink, all airside."
     },
     {
       "id": "ck6b",
@@ -4380,7 +4381,7 @@
       "group": "Before you go",
       "text": "US ESTA, on the official site only. Without it you do not board in Tokyo",
       "due": "2027-01-10",
-      "notes": "YOU TRANSIT THE UNITED STATES ON THE WAY HOME, so this is not optional: AA1373 and AA7 both touch LAX, and Calgary runs US preclearance, which means American immigration checks you in Alberta before you board. Apply at esta.cbp.dhs.gov and ONLY there. About US$40. The lookalike sites that charge a large markup for the same form are the commonest scam aimed at US-bound Australians. It takes minutes but allow 72 hours, and it is tied to your passport, so a renewal invalidates it."
+      "notes": "YOU TRANSIT THE UNITED STATES ON THE WAY HOME, so this is not optional: AA1973 and AA7 both touch Dallas Fort Worth, and Calgary runs US preclearance, which means American immigration checks you in Alberta before you board. Apply at esta.cbp.dhs.gov and ONLY there. About US$40. The lookalike sites that charge a large markup for the same form are the commonest scam aimed at US-bound Australians. It takes minutes but allow 72 hours, and it is tied to your passport, so a renewal invalidates it."
     },
     {
       "id": "ck31",

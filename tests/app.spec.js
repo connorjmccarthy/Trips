@@ -1034,7 +1034,7 @@ test.describe('Japan plus Banff', () => {
     expect(r.start).toBe('2027-02-08');
     expect(r.end).toBe('2027-02-25');
     expect(r.hasOld, 'the Melbourne flight was cancelled and must not still be confirmed').toBe(false);
-    expect(r.codes).toEqual(expect.arrayContaining(['WS81', 'AA1373', 'AA7']));
+    expect(r.codes).toEqual(expect.arrayContaining(['WS81', 'AA1973', 'AA7']));
     expect(r.rates).toMatchObject({ USD: expect.any(Number), CAD: expect.any(Number) });
   });
 

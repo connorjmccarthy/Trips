@@ -9,7 +9,7 @@
       "USD": 0.65,
       "CAD": 0.9439
     },
-    "updatedAt": "2026-12-05T01:59:31Z",
+    "updatedAt": "2026-12-05T02:06:27Z",
     "version": 1,
     "about": "Solo trip in two halves. JAPAN 8 to 17 Feb, Plan B (no skiing): Osaka, Koyasan, Takayama, Shirakawa-go and Hirayu Onsen, finishing with a night in Tokyo. CANADA 17 to 23 Feb: six nights in Banff with four ski days across Sunshine, Lake Louise and Norquay. Home Thu 25 Feb. All five flights booked: JQ815 and the Business Classic Reward out on 8 Feb, WestJet WS81 Narita to Calgary on the 17th, and American AA1973 plus AA7 home on points from the 23rd. The old QF80 to Melbourne was cancelled to make room for Canada.",
     "seedIds": {
@@ -206,6 +206,16 @@
         "p6",
         "p7",
         "p7b",
+        "p31",
+        "p32",
+        "p33",
+        "p34",
+        "p35",
+        "p36",
+        "p37",
+        "p38",
+        "p39",
+        "p40",
         "p7c",
         "p8",
         "p9",
@@ -2129,7 +2139,7 @@
           "location": "Toyoko Inn Tokyo Nihombashi Hamacho Meijiza Mae, 4 min from Hamacho station A1 exit",
           "endTime": "16:15",
           "notes": "BOOKED, ¥9,300 for the night, paid on site. You declared 18:00 to 19:00 as your arrival, which is deliberately later than you will actually turn up: arriving early is never a problem, arriving late without ringing can lose you the room, and the 09:40 Hida out of Takayama is a mountain line in February. Standard check-in is 16:00, or 15:00 with the free membership card. Reservation number is in the Private vault.",
-          "placeId": "p6"
+          "placeId": "p31"
         },
         {
           "id": "j7",
@@ -2141,7 +2151,7 @@
           "cost": 4500,
           "currency": "JPY",
           "notes": "THE WHOLE REASON THIS NIGHT EXISTS. Nine days in Japan and the plan has had you transit Tokyo twice without stopping. Ningyocho is old-Tokyo proper and a short walk from the hotel: Amazake Yokocho, shops that have been on the same corner for a century, Tamahide for oyakodon, Imahan for sukiyaki if you want one more go at beef. If you would rather have the alley-and-smoke version, the izakaya under the railway arches at Yurakucho are fifteen minutes away on the Hibiya line. Either way this is your last night in Japan, so do not eat at the hotel.",
-          "placeId": "p6"
+          "placeId": "p32"
         },
         {
           "id": "c16a",
@@ -2197,7 +2207,7 @@
           "placeId": "p12"
         }
       ],
-      "walk": "6,000-8,000 steps (stations and Narita)",
+      "walk": "8,000-11,000 steps (stations, then Ningyocho in the evening)",
       "variants": {
         "culture": {
           "title": "Takayama → Nagoya → Tokyo, and a night in the city",
@@ -2211,7 +2221,7 @@
       "date": "2027-02-17",
       "title": "Last Tokyo morning, then Japan → Canada",
       "base": "Banff",
-      "notes": "The day the trip changes countries. You leave Tokyo at lunchtime and land in Calgary before lunchtime, because the date line gives the day back. Nothing is rushed until Narita.",
+      "notes": "The day the trip changes countries. You leave Tokyo at lunchtime and land in Calgary before lunchtime, because the date line gives the day back. Nothing is rushed until Narita. TIMES ON THIS DAY ARE LOCAL AT EACH PLACE, as they are on the 8th, which is why the clock appears to run backwards: Narita at 18:30 comes before Calgary at 12:35 in real life, and the map of the day numbers its stops by clock time, so it lists them out of order. Read the list below rather than the map numbering on this one day.",
       "items": [
         {
           "id": "k1",
@@ -2222,7 +2232,7 @@
           "location": "Hamacho",
           "endTime": "09:45",
           "notes": "The free buffet is simple Japanese business-hotel fare: rice, miso, salad, a curry if you are lucky. Eat it, because the next proper meal is on a plane. Check-out is 10:00, which is early, but THEY WILL HOLD THE SUITCASE AT THE DESK all day, so leave it and go out unencumbered.",
-          "placeId": "p5"
+          "placeId": "p31"
         },
         {
           "id": "k2",
@@ -2233,7 +2243,7 @@
           "location": "Ningyocho, Nihonbashi, or anywhere on the Hibiya line",
           "endTime": "14:00",
           "notes": "Deliberately unplanned. You have had nine days of timetables. Options within reach: the Amazake Yokocho lane and the old shops at Ningyocho; Nihonbashi and the Coredo complexes ten minutes north; Tsukiji Outer Market for a last seafood-and-skewers graze, about 20 minutes on the Hibiya line; or Ginza if you want to spend the last of the yen. DO THE TAX-FREE SHOPPING NOW IF AT ALL, because the refund is processed at the airport and you do not want to be doing it at a Narita counter with a flight to catch.",
-          "placeId": "p2"
+          "placeId": "p32"
         },
         {
           "id": "k3",
@@ -2245,7 +2255,8 @@
           "endTime": "14:50",
           "cost": 400,
           "currency": "JPY",
-          "notes": "Reverse of yesterday. The Sobu Rapid drops you on the same deep platforms the N’EX leaves from, so there is no crossing the station with luggage."
+          "notes": "Reverse of yesterday. The Sobu Rapid drops you on the same deep platforms the N’EX leaves from, so there is no crossing the station with luggage.",
+          "placeId": "p7"
         },
         {
           "id": "k4",
@@ -2257,7 +2268,8 @@
           "endTime": "16:15",
           "cost": 0,
           "currency": "JPY",
-          "notes": "TERMINAL 1, NOT TERMINAL 2. Everything in this plan used to say T2 because the old flight was Qantas; WestJet goes from T1, which is the stop before. Covered by the N’EX round-trip ticket you bought on day one. About 55 minutes, every 30 minutes, so a missed one is not a crisis."
+          "notes": "TERMINAL 1, NOT TERMINAL 2. Everything in this plan used to say T2 because the old flight was Qantas; WestJet goes from T1, which is the stop before. Covered by the N’EX round-trip ticket you bought on day one. About 55 minutes, every 30 minutes, so a missed one is not a crisis.",
+          "placeId": "p33"
         },
         {
           "id": "k5",
@@ -2267,7 +2279,8 @@
           "status": "planned",
           "location": "NRT Terminal 1, international departures",
           "endTime": "17:30",
-          "notes": "Since November 2026 tax-free is a refund at the airport rather than a discount at the till, so you need the receipts, the goods and your passport, and you do it BEFORE check-in because the goods have to be with you. Then WestJet check-in. One checked bag is included on your Econo fare. Have the Canadian eTA and the US ESTA on your phone; WestJet will ask for the eTA at the gate."
+          "notes": "Since November 2026 tax-free is a refund at the airport rather than a discount at the till, so you need the receipts, the goods and your passport, and you do it BEFORE check-in because the goods have to be with you. Then WestJet check-in. One checked bag is included on your Econo fare. Have the Canadian eTA and the US ESTA on your phone; WestJet will ask for the eTA at the gate.",
+          "placeId": "p33"
         },
         {
           "id": "k6",
@@ -2277,7 +2290,8 @@
           "status": "booked",
           "location": "NRT T1 → YYC",
           "endTime": "12:35",
-          "notes": "BOOKED. Nonstop, about 10 hours, Boeing 787-9. You leave at half six in the evening and land at twenty-five to one the SAME afternoon, which never stops being strange. Sleep if you can: Banff is 7 hours behind Tokyo in the sense that matters, and you want to be upright until about 9pm Calgary time tonight."
+          "notes": "BOOKED. Nonstop, about 10 hours, Boeing 787-9. You leave at half six in the evening and land at twenty-five to one the SAME afternoon, which never stops being strange. Sleep if you can: Banff is 7 hours behind Tokyo in the sense that matters, and you want to be upright until about 9pm Calgary time tonight.",
+          "placeId": "p33"
         },
         {
           "id": "k7",
@@ -2287,7 +2301,8 @@
           "status": "planned",
           "location": "YYC international arrivals",
           "endTime": "14:00",
-          "notes": "Canadian border is usually quick on a primary inspection kiosk with an eTA. Allow 45 to 75 minutes for the hall and the bag. Your SkiBig3 package includes the arrival transfer to Banff, so find the Banff Airporter desk rather than a taxi. SIM: your Japan eSIM dies here, so have a Canada one installed and ready to switch on before you leave the terminal."
+          "notes": "Canadian border is usually quick on a primary inspection kiosk with an eTA. Allow 45 to 75 minutes for the hall and the bag. Your SkiBig3 package includes the arrival transfer to Banff, so find the Banff Airporter desk rather than a taxi. SIM: your Japan eSIM dies here, so have a Canada one installed and ready to switch on before you leave the terminal.",
+          "placeId": "p34"
         },
         {
           "id": "k8",
@@ -2297,7 +2312,8 @@
           "status": "planned",
           "location": "Banff Airporter, included in the package",
           "endTime": "16:30",
-          "notes": "About 1h45 along the Trans-Canada, flat prairie for the first hour and then the Rockies arrive all at once at Canmore, which is worth staying awake for. Included in the package, both ways."
+          "notes": "About 1h45 along the Trans-Canada, flat prairie for the first hour and then the Rockies arrive all at once at Canmore, which is worth staying awake for. Included in the package, both ways.",
+          "placeId": "p35"
         },
         {
           "id": "k9",
@@ -2307,7 +2323,8 @@
           "status": "planned",
           "location": "429 Banff Avenue, Banff",
           "endTime": "17:15",
-          "notes": "BOOKED as part of the SkiBig3 package, 17 to 23 Feb, standard room. About 0.5 to 0.7 km from downtown Banff, a seven minute walk, with a bus stop out the front running both into town and up to the hills. YOUR LIFT PASS SHOULD BE WAITING AT THE FRONT DESK: SkiBig3 delivers to the hotel about 24 hours before the first ski day, and the name on the pass has to match the name on the room. If it is not there, ring them tonight rather than at 8am tomorrow."
+          "notes": "BOOKED as part of the SkiBig3 package, 17 to 23 Feb, standard room. About 0.5 to 0.7 km from downtown Banff, a seven minute walk, with a bus stop out the front running both into town and up to the hills. YOUR LIFT PASS SHOULD BE WAITING AT THE FRONT DESK: SkiBig3 delivers to the hotel about 24 hours before the first ski day, and the name on the pass has to match the name on the room. If it is not there, ring them tonight rather than at 8am tomorrow.",
+          "placeId": "p35"
         },
         {
           "id": "k10",
@@ -2318,10 +2335,11 @@
           "location": "Banff Avenue",
           "cost": 60,
           "currency": "CAD",
-          "notes": "You have been awake a long time and crossed the date line. Walk into town, eat something with meat in it, be in bed by nine. Banff Avenue has everything within four blocks. Tomorrow is a ski day and the first lift is 09:00."
+          "notes": "You have been awake a long time and crossed the date line. Walk into town, eat something with meat in it, be in bed by nine. Banff Avenue has everything within four blocks. Tomorrow is a ski day and the first lift is 09:00.",
+          "placeId": "p35"
         }
       ],
-      "walk": "3,000-5,000 steps (Melbourne connection, then the drive)"
+      "walk": "6,000-9,000 steps (a Tokyo morning on foot, then airports)"
     },
     {
       "id": "d0218",
@@ -2339,7 +2357,8 @@
           "location": "Banff Avenue",
           "cost": 20,
           "currency": "CAD",
-          "notes": "Eat properly. Mountain food in Canada is expensive and mediocre, and the lifts are a long way from a sandwich."
+          "notes": "Eat properly. Mountain food in Canada is expensive and mediocre, and the lifts are a long way from a sandwich.",
+          "placeId": "p35"
         },
         {
           "id": "l2",
@@ -2349,7 +2368,8 @@
           "status": "planned",
           "location": "Stop outside the hotel on Banff Avenue",
           "endTime": "09:00",
-          "notes": "The ski shuttles run from Banff Avenue and the stop is at your door. About 25 minutes to the Sunshine base, then the gondola up to the village, which is another 15 minutes and is part of getting there rather than a lift run."
+          "notes": "The ski shuttles run from Banff Avenue and the stop is at your door. About 25 minutes to the Sunshine base, then the gondola up to the village, which is another 15 minutes and is part of getting there rather than a lift run.",
+          "placeId": "p36"
         },
         {
           "id": "l3",
@@ -2359,7 +2379,8 @@
           "status": "planned",
           "location": "Sunshine Village, Banff National Park",
           "endTime": "15:30",
-          "notes": "SKI DAY 1 OF 4. The highest of the three and the one that gets the most snow, 3,300 acres straddling the Continental Divide with Alberta on one side and British Columbia on the other. Mostly intermediate, which suits a first day back on skis after a couple of years off. Delirium Dive is the famous bit and needs a transceiver, a partner and a sign-out, and is emphatically not a day-one proposition. Your gear is the Mid Performance package from the SkiBig3 rental, collected at the base."
+          "notes": "SKI DAY 1 OF 4. The highest of the three and the one that gets the most snow, 3,300 acres straddling the Continental Divide with Alberta on one side and British Columbia on the other. Mostly intermediate, which suits a first day back on skis after a couple of years off. Delirium Dive is the famous bit and needs a transceiver, a partner and a sign-out, and is emphatically not a day-one proposition. Your gear is the Mid Performance package from the SkiBig3 rental, collected at the base.",
+          "placeId": "p36"
         },
         {
           "id": "l4",
@@ -2369,7 +2390,8 @@
           "status": "planned",
           "location": "Sunshine Village",
           "cost": 30,
-          "currency": "CAD"
+          "currency": "CAD",
+          "placeId": "p36"
         },
         {
           "id": "l5",
@@ -2380,9 +2402,11 @@
           "location": "Banff Avenue",
           "cost": 70,
           "currency": "CAD",
-          "notes": "Steak country, and you have earned it. Book if it is a name place, because Banff fills up in season even midweek."
+          "notes": "Steak country, and you have earned it. Book if it is a name place, because Banff fills up in season even midweek.",
+          "placeId": "p35"
         }
-      ]
+      ],
+      "walk": "5,000-8,000 steps (ski boots; the walking is short but the vertical is not)"
     },
     {
       "id": "d0219",
@@ -2399,7 +2423,8 @@
           "status": "planned",
           "location": "Banff Avenue",
           "endTime": "08:55",
-          "notes": "About 45 to 55 minutes up the Trans-Canada. Longer than Sunshine, so leave on time; the buses are not frequent."
+          "notes": "About 45 to 55 minutes up the Trans-Canada. Longer than Sunshine, so leave on time; the buses are not frequent.",
+          "placeId": "p37"
         },
         {
           "id": "m2",
@@ -2409,7 +2434,8 @@
           "status": "planned",
           "location": "Lake Louise, Banff National Park",
           "endTime": "15:30",
-          "notes": "SKI DAY 2 OF 4. 4,200 acres across four faces, and the back bowls are the reason to come: wide, open, and looking straight across at the Victoria Glacier. Every lift has a green, blue and black off it, which is unusual and means you can push yourself without committing to a whole run you regret. Colder than Sunshine and more exposed, so this is the day for the extra layer."
+          "notes": "SKI DAY 2 OF 4. 4,200 acres across four faces, and the back bowls are the reason to come: wide, open, and looking straight across at the Victoria Glacier. Every lift has a green, blue and black off it, which is unusual and means you can push yourself without committing to a whole run you regret. Colder than Sunshine and more exposed, so this is the day for the extra layer.",
+          "placeId": "p37"
         },
         {
           "id": "m3",
@@ -2419,7 +2445,8 @@
           "status": "planned",
           "location": "Lake Louise",
           "cost": 30,
-          "currency": "CAD"
+          "currency": "CAD",
+          "placeId": "p37"
         },
         {
           "id": "m4",
@@ -2429,9 +2456,11 @@
           "status": "idea",
           "location": "Lake Louise lakefront, below the Fairmont",
           "endTime": "17:00",
-          "notes": "Ten minutes from the ski hill and a completely different place: the lake frozen solid, a skating rink cleared on it, an ice castle some years, and the Victoria Glacier at the end of it. In February it is white rather than the turquoise of the postcards, and arguably better for it. Free, and the bus back goes past."
+          "notes": "Ten minutes from the ski hill and a completely different place: the lake frozen solid, a skating rink cleared on it, an ice castle some years, and the Victoria Glacier at the end of it. In February it is white rather than the turquoise of the postcards, and arguably better for it. Free, and the bus back goes past.",
+          "placeId": "p38"
         }
-      ]
+      ],
+      "walk": "5,000-8,000 steps (ski day)"
     },
     {
       "id": "d0220",
@@ -2448,7 +2477,8 @@
           "status": "planned",
           "location": "Banff Avenue",
           "cost": 25,
-          "currency": "CAD"
+          "currency": "CAD",
+          "placeId": "p35"
         },
         {
           "id": "n2",
@@ -2460,7 +2490,8 @@
           "endTime": "13:00",
           "cost": 75,
           "currency": "CAD",
-          "notes": "Eight minutes up to 2,281m, then a boardwalk along the ridge to the Cosmic Ray Station with the whole Bow Valley underneath you. Book online for the cheaper rate and a timed slot. On a clear February day it is the best view you will get without a lift pass; in cloud it is a waste of CAD 75, so look at the mountain before you buy."
+          "notes": "Eight minutes up to 2,281m, then a boardwalk along the ridge to the Cosmic Ray Station with the whole Bow Valley underneath you. Book online for the cheaper rate and a timed slot. On a clear February day it is the best view you will get without a lift pass; in cloud it is a waste of CAD 75, so look at the mountain before you buy.",
+          "placeId": "p39"
         },
         {
           "id": "n3",
@@ -2470,7 +2501,8 @@
           "status": "planned",
           "location": "Banff Avenue",
           "cost": 30,
-          "currency": "CAD"
+          "currency": "CAD",
+          "placeId": "p35"
         },
         {
           "id": "n4",
@@ -2480,7 +2512,8 @@
           "status": "idea",
           "location": "Banff Avenue and Bear Street",
           "endTime": "16:30",
-          "notes": "Banff Avenue is four blocks of outdoor shops, galleries and places to eat, with the Bow River at the bottom and Cascade Mountain filling the end of the street. The Whyte Museum is the one indoor thing worth the hour if the weather turns."
+          "notes": "Banff Avenue is four blocks of outdoor shops, galleries and places to eat, with the Bow River at the bottom and Cascade Mountain filling the end of the street. The Whyte Museum is the one indoor thing worth the hour if the weather turns.",
+          "placeId": "p35"
         },
         {
           "id": "n5",
@@ -2492,7 +2525,8 @@
           "endTime": "19:00",
           "cost": 20,
           "currency": "CAD",
-          "notes": "Open-air mineral pool at 37 to 40 degrees at 1,585m, snow on the rails, steam everywhere, the Rockies in front of you. CHECK IT IS OPEN AND CHECK THE HOURS BEFORE YOU GO: it closed in October 2026 for annual maintenance and the reopening date was still only expected, and recent hours have run closer to 13:00 to 22:00 than the 10:00 most guides print. Ring Parks Canada on 1-800-767-1611. Swimsuit rental is available if you did not bring one. No tattoo rules anywhere in Canada, which after Japan is a relief."
+          "notes": "Open-air mineral pool at 37 to 40 degrees at 1,585m, snow on the rails, steam everywhere, the Rockies in front of you. CHECK IT IS OPEN AND CHECK THE HOURS BEFORE YOU GO: it closed in October 2026 for annual maintenance and the reopening date was still only expected, and recent hours have run closer to 13:00 to 22:00 than the 10:00 most guides print. Ring Parks Canada on 1-800-767-1611. Swimsuit rental is available if you did not bring one. No tattoo rules anywhere in Canada, which after Japan is a relief.",
+          "placeId": "p40"
         },
         {
           "id": "n6",
@@ -2503,9 +2537,11 @@
           "location": "Banff",
           "cost": 85,
           "currency": "CAD",
-          "notes": "The one night to spend on it, since you are not skiing tomorrow morning on a sore head. Elk, bison and Alberta beef are the local specialities and Alberta beef is genuinely a thing rather than a tourist line."
+          "notes": "The one night to spend on it, since you are not skiing tomorrow morning on a sore head. Elk, bison and Alberta beef are the local specialities and Alberta beef is genuinely a thing rather than a tourist line.",
+          "placeId": "p35"
         }
-      ]
+      ],
+      "walk": "10,000-14,000 steps (town, the gondola boardwalk, and the walk to the springs)"
     },
     {
       "id": "d0221",
@@ -2522,7 +2558,8 @@
           "status": "planned",
           "location": "Banff",
           "endTime": "15:30",
-          "notes": "SKI DAY 3 OF 4. By now you know which one suits you. The third option is Mt Norquay, which is ten minutes from town rather than 25 or 50, is much smaller, and is where locals go for a half day. If the legs are complaining, Norquay plus an early finish is a better day than grinding out another full one at Louise."
+          "notes": "SKI DAY 3 OF 4. By now you know which one suits you. The third option is Mt Norquay, which is ten minutes from town rather than 25 or 50, is much smaller, and is where locals go for a half day. If the legs are complaining, Norquay plus an early finish is a better day than grinding out another full one at Louise.",
+          "placeId": "p35"
         },
         {
           "id": "o2",
@@ -2532,7 +2569,8 @@
           "status": "planned",
           "location": "Banff",
           "cost": 30,
-          "currency": "CAD"
+          "currency": "CAD",
+          "placeId": "p35"
         },
         {
           "id": "o3",
@@ -2542,9 +2580,11 @@
           "status": "planned",
           "location": "Banff Avenue",
           "cost": 70,
-          "currency": "CAD"
+          "currency": "CAD",
+          "placeId": "p35"
         }
-      ]
+      ],
+      "walk": "5,000-8,000 steps (ski day)"
     },
     {
       "id": "d0222",
@@ -2561,7 +2601,8 @@
           "status": "planned",
           "location": "Banff",
           "endTime": "15:30",
-          "notes": "SKI DAY 4 OF 4, and the last of the lift pass. Finish somewhere you want to finish rather than somewhere you have not tried. RETURN THE RENTAL GEAR TODAY, at the shop you collected it from, because tomorrow morning is a transfer not a ski morning."
+          "notes": "SKI DAY 4 OF 4, and the last of the lift pass. Finish somewhere you want to finish rather than somewhere you have not tried. RETURN THE RENTAL GEAR TODAY, at the shop you collected it from, because tomorrow morning is a transfer not a ski morning.",
+          "placeId": "p35"
         },
         {
           "id": "p2",
@@ -2571,7 +2612,8 @@
           "status": "planned",
           "location": "Banff",
           "cost": 30,
-          "currency": "CAD"
+          "currency": "CAD",
+          "placeId": "p35"
         },
         {
           "id": "p3",
@@ -2581,7 +2623,8 @@
           "status": "planned",
           "location": "Banff",
           "endTime": "17:30",
-          "notes": "Gear back, bag packed, and work out what is coming home. Then the last dinner without a 6am alarm hanging over it."
+          "notes": "Gear back, bag packed, and work out what is coming home. Then the last dinner without a 6am alarm hanging over it.",
+          "placeId": "p35"
         },
         {
           "id": "p4",
@@ -2591,9 +2634,11 @@
           "status": "planned",
           "location": "Banff Avenue",
           "cost": 80,
-          "currency": "CAD"
+          "currency": "CAD",
+          "placeId": "p35"
         }
-      ]
+      ],
+      "walk": "5,000-8,000 steps (ski day)"
     },
     {
       "id": "d0223",
@@ -2610,7 +2655,8 @@
           "status": "planned",
           "location": "Irwin’s Mountain Inn",
           "endTime": "10:00",
-          "notes": "Check out and get the bag downstairs. Nothing to buy in Banff that you cannot buy at Calgary airport, and the duty free is the other side of preclearance."
+          "notes": "Check out and get the bag downstairs. Nothing to buy in Banff that you cannot buy at Calgary airport, and the duty free is the other side of preclearance.",
+          "placeId": "p35"
         },
         {
           "id": "q2",
@@ -2620,7 +2666,8 @@
           "status": "planned",
           "location": "Banff Airporter, included in the package",
           "endTime": "12:15",
-          "notes": "About 1h45. BOOK THE SEAT ON THIS WHEN YOU ARRIVE, not on the day: the departure transfer is in your package but the coaches run to a timetable and the one that gets you there for noon is the one that matters."
+          "notes": "About 1h45. BOOK THE SEAT ON THIS WHEN YOU ARRIVE, not on the day: the departure transfer is in your package but the coaches run to a timetable and the one that gets you there for noon is the one that matters.",
+          "placeId": "p34"
         },
         {
           "id": "q3",
@@ -2630,7 +2677,8 @@
           "status": "planned",
           "location": "YYC, US departures hall",
           "endTime": "13:30",
-          "notes": "THE THING TO GET RIGHT TODAY. Calgary has United States preclearance, so you clear American immigration and customs HERE, in Alberta, before you board. You need the ESTA, and the queue can be long. Check in with American, drop the bag, then go straight to preclearance rather than browsing. Once through you are in a sealed US-domestic area and you land at Dallas as a domestic arrival, which is the one genuinely nice thing about this routing."
+          "notes": "THE THING TO GET RIGHT TODAY. Calgary has United States preclearance, so you clear American immigration and customs HERE, in Alberta, before you board. You need the ESTA, and the queue can be long. Check in with American, drop the bag, then go straight to preclearance rather than browsing. Once through you are in a sealed US-domestic area and you land at Dallas as a domestic arrival, which is the one genuinely nice thing about this routing.",
+          "placeId": "p34"
         },
         {
           "id": "q4",
@@ -2640,7 +2688,8 @@
           "status": "booked",
           "location": "YYC → DFW",
           "endTime": "17:40",
-          "notes": "BOOKED on points, with AA7, as one Qantas Classic Reward: 56,800 points plus C$297.62 for the pair. Operated by American Airlines. One checked bag included, through to Brisbane."
+          "notes": "BOOKED on points, with AA7, as one Qantas Classic Reward: 56,800 points plus C$297.62 for the pair. Operated by American Airlines. One checked bag included, through to Brisbane.",
+          "placeId": "p34"
         },
         {
           "id": "q5",
@@ -2652,7 +2701,8 @@
           "endTime": "06:30",
           "notes": "The long one home, and one of the longest flights American operates. Same booking as AA1973, with 4h10 at Dallas between them: you arrive domestic and leave international, so it is a Skylink hop between terminals but all airside. Same booking as AA1973. You leave on Tuesday night and land on THURSDAY MORNING, because the date line takes Wednesday off you entirely. 24h36 from Calgary door to door."
         }
-      ]
+      ],
+      "walk": "4,000-6,000 steps (transfer, preclearance, and a lot of sitting)"
     },
     {
       "id": "d0224",
@@ -2677,7 +2727,8 @@
           "status": "planned",
           "location": "BNE International",
           "endTime": "07:45",
-          "notes": "SmartGate, then the bag, then biosecurity, and this is the one to take seriously after Canada. DECLARE ANYTHING WOODEN, ANYTHING FOOD, AND THE KNIFE IS FINE IN CHECKED BAGGAGE. If you bought anything in Banff made of wood, bone, antler or hide, declare it; the fine for not declaring is far worse than the inspection."
+          "notes": "SmartGate, then the bag, then biosecurity, and this is the one to take seriously after Canada. DECLARE ANYTHING WOODEN, ANYTHING FOOD, AND THE KNIFE IS FINE IN CHECKED BAGGAGE. If you bought anything in Banff made of wood, bone, antler or hide, declare it; the fine for not declaring is far worse than the inspection.",
+          "placeId": "p2"
         },
         {
           "id": "r2",
@@ -2686,9 +2737,11 @@
           "title": "Picked up, then home to Gympie",
           "status": "planned",
           "location": "BNE → Gympie, about 1h45",
-          "notes": "No car to collect and no shuttle to find, so walk straight out to the kerb. Tell them the real arrival time the week before, and again if the flight shifts: AA7 is a fourteen hour sector and lands at 06:30, so they are leaving Gympie around 04:30 to meet you. Eighteen days and a long night behind you, so buy them breakfast on the way home rather than falling asleep in the passenger seat."
+          "notes": "No car to collect and no shuttle to find, so walk straight out to the kerb. Tell them the real arrival time the week before, and again if the flight shifts: AA7 is a fourteen hour sector and lands at 06:30, so they are leaving Gympie around 04:30 to meet you. Eighteen days and a long night behind you, so buy them breakfast on the way home rather than falling asleep in the passenger seat.",
+          "placeId": "p1"
         }
-      ]
+      ],
+      "walk": "2,000-4,000 steps (arrivals hall, then the car)"
     }
   ],
   "flights": {
@@ -4756,6 +4809,95 @@
       "lat": 35.4429,
       "lng": 139.6453,
       "notes": "The engraver works from the ground floor of the Yokohama Bazaar building directly across from the temple. Reached by staying on the N’EX past Tokyo to Yokohama, then the Minatomirai Line to Motomachi-Chukagai."
+    },
+    {
+      "id": "p31",
+      "name": "Toyoko Inn, Hamacho",
+      "kind": "hotel",
+      "town": "Tokyo",
+      "lat": 35.6868,
+      "lng": 139.7886,
+      "notes": "Your one Tokyo night, 16 Feb. 4 min from Hamacho station A1 exit."
+    },
+    {
+      "id": "p32",
+      "name": "Ningyocho",
+      "kind": "activity",
+      "town": "Tokyo",
+      "lat": 35.6862,
+      "lng": 139.7826,
+      "notes": "Amazake Yokocho and the old shops. 10-12 min walk from the hotel."
+    },
+    {
+      "id": "p33",
+      "name": "Narita Airport T1",
+      "kind": "airport",
+      "town": "Narita",
+      "lat": 35.7719,
+      "lng": 140.3886,
+      "notes": "WestJet flies from TERMINAL 1. Qantas used T2, which is why the old plan said so."
+    },
+    {
+      "id": "p34",
+      "name": "Calgary International Airport (YYC)",
+      "kind": "airport",
+      "town": "Calgary",
+      "lat": 51.1315,
+      "lng": -114.0106,
+      "notes": "In on the 17th, out on the 23rd. US preclearance is here, not in the States."
+    },
+    {
+      "id": "p35",
+      "name": "Banff townsite",
+      "kind": "town",
+      "town": "Banff",
+      "lat": 51.1784,
+      "lng": -115.5708,
+      "notes": "Irwin’s Mountain Inn is at 429 Banff Avenue, about 7 min walk from the middle of town."
+    },
+    {
+      "id": "p36",
+      "name": "Banff Sunshine",
+      "kind": "activity",
+      "town": "Banff",
+      "lat": 51.0784,
+      "lng": -115.7778,
+      "notes": "The highest and snowiest of the three, about 25 min from town plus the gondola up."
+    },
+    {
+      "id": "p37",
+      "name": "Lake Louise Ski Resort",
+      "kind": "activity",
+      "town": "Lake Louise",
+      "lat": 51.4419,
+      "lng": -116.1545,
+      "notes": "45 to 55 min up the Trans-Canada. The back bowls are the reason to come."
+    },
+    {
+      "id": "p38",
+      "name": "Lake Louise (the lake)",
+      "kind": "activity",
+      "town": "Lake Louise",
+      "lat": 51.4254,
+      "lng": -116.1773,
+      "notes": "Frozen solid in February, with a rink cleared on it. 10 min from the ski hill."
+    },
+    {
+      "id": "p39",
+      "name": "Banff Gondola, Sulphur Mountain",
+      "kind": "activity",
+      "town": "Banff",
+      "lat": 51.1494,
+      "lng": -115.5722
+    },
+    {
+      "id": "p40",
+      "name": "Banff Upper Hot Springs",
+      "kind": "activity",
+      "town": "Banff",
+      "lat": 51.152,
+      "lng": -115.5684,
+      "notes": "Next to the gondola base. Ring Parks Canada first; hours move and it was closed for maintenance in late 2026."
     },
     {
       "id": "p7c",

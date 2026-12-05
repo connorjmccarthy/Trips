@@ -111,7 +111,7 @@ days = [
     item('j6', '15:45', 'stay', 'Check in at the Toyoko Inn, Hamacho', location='Toyoko Inn Tokyo Nihombashi Hamacho Meijiza Mae, 4 min from Hamacho station A1 exit', endTime='16:15', notes='BOOKED, ¥9,300 for the night, paid on site. You declared 18:00 to 19:00 as your arrival, which is deliberately later than you will actually turn up: arriving early is never a problem, arriving late without ringing can lose you the room, and the 09:40 Hida out of Takayama is a mountain line in February. Standard check-in is 16:00, or 15:00 with the free membership card. Reservation number is in the Private vault.'),
     item('j7', '17:30', 'food', 'Your one Tokyo evening: Ningyocho', location='Ningyocho, 10-12 min walk, or one stop on the Hibiya line', cost=4500, currency='JPY', notes='THE WHOLE REASON THIS NIGHT EXISTS. Nine days in Japan and the plan has had you transit Tokyo twice without stopping. Ningyocho is old-Tokyo proper and a short walk from the hotel: Amazake Yokocho, shops that have been on the same corner for a century, Tamahide for oyakodon, Imahan for sukiyaki if you want one more go at beef. If you would rather have the alley-and-smoke version, the izakaya under the railway arches at Yurakucho are fifteen minutes away on the Hibiya line. Either way this is your last night in Japan, so do not eat at the hotel.'),
   ]),
-  dict(id='d0217', date='2027-02-17', title='Last Tokyo morning, then Japan → Canada', base='Banff', notes='The day the trip changes countries. You leave Tokyo at lunchtime and land in Calgary before lunchtime, because the date line gives the day back. Nothing is rushed until Narita.', items=[
+  dict(id='d0217', date='2027-02-17', title='Last Tokyo morning, then Japan → Canada', base='Banff', notes='The day the trip changes countries. You leave Tokyo at lunchtime and land in Calgary before lunchtime, because the date line gives the day back. Nothing is rushed until Narita. TIMES ON THIS DAY ARE LOCAL AT EACH PLACE, as they are on the 8th, which is why the clock appears to run backwards: Narita at 18:30 comes before Calgary at 12:35 in real life, and the map of the day numbers its stops by clock time, so it lists them out of order. Read the list below rather than the map numbering on this one day.', items=[
     item('k1', '08:00', 'food', 'Toyoko Inn breakfast, then check out', location='Hamacho', endTime='09:45', notes='The free buffet is simple Japanese business-hotel fare: rice, miso, salad, a curry if you are lucky. Eat it, because the next proper meal is on a plane. Check-out is 10:00, which is early, but THEY WILL HOLD THE SUITCASE AT THE DESK all day, so leave it and go out unencumbered.'),
     item('k2', '10:00', 'activity', 'Four hours of Tokyo, bag-free', location='Ningyocho, Nihonbashi, or anywhere on the Hibiya line', endTime='14:00', status='idea', notes='Deliberately unplanned. You have had nine days of timetables. Options within reach: the Amazake Yokocho lane and the old shops at Ningyocho; Nihonbashi and the Coredo complexes ten minutes north; Tsukiji Outer Market for a last seafood-and-skewers graze, about 20 minutes on the Hibiya line; or Ginza if you want to spend the last of the yen. DO THE TAX-FREE SHOPPING NOW IF AT ALL, because the refund is processed at the airport and you do not want to be doing it at a Narita counter with a flight to catch.'),
     item('k3', '14:15', 'transfer', 'Collect the bag, back to Tokyo Station', location='Hamacho ' + chr(8594) + ' Bakuro-yokoyama ' + chr(8594) + ' Tokyo Station', endTime='14:50', cost=400, currency='JPY', notes='Reverse of yesterday. The Sobu Rapid drops you on the same deep platforms the N' + chr(8217) + 'EX leaves from, so there is no crossing the station with luggage.'),
@@ -361,6 +361,16 @@ places = [
   dict(id='p6', name='Narita Airport T2', kind='airport', town='Narita', lat=35.7720, lng=140.3929, notes='Arrive 9 Feb, depart 15 Feb.'),
   dict(id='p7', name='Tokyo Station', kind='station', town='Tokyo', lat=35.6812, lng=139.7671, notes='N’EX arrives here; Shinkansen to Osaka and Nagano.'),
   dict(id='p7b', name='Kanteibyo, Yokohama Chinatown', kind='activity', town='Yokohama', lat=35.4429, lng=139.6453, notes='The engraver works from the ground floor of the Yokohama Bazaar building directly across from the temple. Reached by staying on the N’EX past Tokyo to Yokohama, then the Minatomirai Line to Motomachi-Chukagai.'),
+  dict(id='p31', name='Toyoko Inn, Hamacho', kind='hotel', town='Tokyo', lat=35.6868, lng=139.7886, notes='Your one Tokyo night, 16 Feb. 4 min from Hamacho station A1 exit.'),
+  dict(id='p32', name='Ningyocho', kind='activity', town='Tokyo', lat=35.6862, lng=139.7826, notes='Amazake Yokocho and the old shops. 10-12 min walk from the hotel.'),
+  dict(id='p33', name='Narita Airport T1', kind='airport', town='Narita', lat=35.7719, lng=140.3886, notes='WestJet flies from TERMINAL 1. Qantas used T2, which is why the old plan said so.'),
+  dict(id='p34', name='Calgary International Airport (YYC)', kind='airport', town='Calgary', lat=51.1315, lng=-114.0106, notes='In on the 17th, out on the 23rd. US preclearance is here, not in the States.'),
+  dict(id='p35', name='Banff townsite', kind='town', town='Banff', lat=51.1784, lng=-115.5708, notes='Irwin\u2019s Mountain Inn is at 429 Banff Avenue, about 7 min walk from the middle of town.'),
+  dict(id='p36', name='Banff Sunshine', kind='activity', town='Banff', lat=51.0784, lng=-115.7778, notes='The highest and snowiest of the three, about 25 min from town plus the gondola up.'),
+  dict(id='p37', name='Lake Louise Ski Resort', kind='activity', town='Lake Louise', lat=51.4419, lng=-116.1545, notes='45 to 55 min up the Trans-Canada. The back bowls are the reason to come.'),
+  dict(id='p38', name='Lake Louise (the lake)', kind='activity', town='Lake Louise', lat=51.4254, lng=-116.1773, notes='Frozen solid in February, with a rink cleared on it. 10 min from the ski hill.'),
+  dict(id='p39', name='Banff Gondola, Sulphur Mountain', kind='activity', town='Banff', lat=51.1494, lng=-115.5722),
+  dict(id='p40', name='Banff Upper Hot Springs', kind='activity', town='Banff', lat=51.1520, lng=-115.5684, notes='Next to the gondola base. Ring Parks Canada first; hours move and it was closed for maintenance in late 2026.'),
   dict(id='p7c', name='Shin-Yokohama Station', kind='station', town='Yokohama', lat=35.5065, lng=139.6170, notes='Where you rejoin the Tokaido Shinkansen on the 9th. Every Nozomi stops here, which is what makes the Chinatown stop nearly free.'),
   dict(id='p8', name='Shin-Osaka Station', kind='station', town='Osaka', lat=34.7335, lng=135.5002),
   dict(id='p9', name='Universal Studios Japan', kind='park', town='Osaka', lat=34.6654, lng=135.4323, notes='Super Nintendo World. Universal City station is 5 min walk.'),
@@ -645,7 +655,15 @@ WALK = {
   '2027-02-14': '12,000-15,000 steps (Togakushi cedar avenue and Zenko-ji)',
   '2027-02-15': '6,000-9,000 steps (ski day)',
   '2027-02-16': '6,000-8,000 steps (stations and Narita)',
-  '2027-02-17': '3,000-5,000 steps (Melbourne connection, then the drive)',
+  '2027-02-16': '8,000-11,000 steps (stations, then Ningyocho in the evening)',
+  '2027-02-17': '6,000-9,000 steps (a Tokyo morning on foot, then airports)',
+  '2027-02-18': '5,000-8,000 steps (ski boots; the walking is short but the vertical is not)',
+  '2027-02-19': '5,000-8,000 steps (ski day)',
+  '2027-02-20': '10,000-14,000 steps (town, the gondola boardwalk, and the walk to the springs)',
+  '2027-02-21': '5,000-8,000 steps (ski day)',
+  '2027-02-22': '5,000-8,000 steps (ski day)',
+  '2027-02-23': '4,000-6,000 steps (transfer, preclearance, and a lot of sitting)',
+  '2027-02-25': '2,000-4,000 steps (arrivals hall, then the car)',
 }
 B_WALK = {
   '2027-02-11': '12,000-15,000 steps (Okunoin is 2 km each way, plus the Garan; flat, may be icy)',
@@ -738,22 +756,28 @@ questions.insert(0, dict(id='q12', question='Plan A (ski) or Plan B (no skiing)?
 # ---- link itinerary items to map places (placeId) ---------------------------
 PLACE_OF = {
   'a1': 'p2', 'a2': 'p2', 'a2b': 'p4', 'a3': 'p4', 'a4': 'p4', 'a5': 'p5', 'a6': 'p5', 'a7': 'p5',
-  'b1': 'p6', 'b2': 'p6', 'b3': 'p7', 'b4': 'p7', 'b5': 'p8', 'b6': 'p27', 'b6c': 'p25', 'b6d': 'p25', 'b7': 'p11', 'b7b': 'p10', 'b8': 'p10', 'c7': 'p20', 'c7b': 'p28', 'c7c': 'p29',
+  'b1': 'p6', 'b2': 'p6', 'b4': 'p7', 'b5': 'p8', 'b6': 'p27', 'b7b': 'p10', 'b8': 'p10', 'c7': 'p20', 'c7b': 'p28', 'c7c': 'p29',
   'c1': 'p9', 'c6b': 'p30', 'c2': 'p9', 'c3': 'p9', 'c4': 'p9', 'c5': 'p9', 'c6': 'p9',
   'e1': 'p8', 'e2': 'p12', 'e3': 'p22', 'e4': 'p21', 'e5': 'p21', 'e6': 'p21', 'e7': 'p21', 'e8': 'p13', 'e9': 'p14', 'e10': 'p15', 'e11': 'p15', 'e12': 'p15',
   'f0': 'p15', 'f1': 'p16', 'f2': 'p16', 'f3': 'p15', 'f4': 'p15',
   'g1': 'p16', 'g2': 'p16', 'g3': 'p15', 'g4': 'p15',
   'h1': 'p13', 'h2': 'p23', 'h3': 'p23', 'h4': 'p23', 'h5': 'p23', 'h6': 'p24', 'h7': 'p24', 'h8': 'p15', 'h9': 'p15', 'h10': 'p15', 'h11': 'p16',
   'i1': 'p16', 'i2': 'p16', 'i3': 'p15', 'i4': 'p15', 'i5': 'p15',
-  'j1': 'p16', 'j2': 'p15', 'j3': 'p15', 'j4': 'p14', 'j5': 'p7', 'j6': 'p6', 'j7': 'p6', 'j8': 'p6',
-  'k1': 'p5', 'k1b': 'p5', 'k2': 'p2',
+  'j1': 'p16', 'j2': 'p15', 'j3': 'p15', 'j4': 'p14', 'j5': 'p7', 'j6': 'p31', 'j7': 'p32',   # 17 Feb: Tokyo morning, Narita T1, then Calgary and Banff
+  'k1': 'p31', 'k2': 'p32', 'k3': 'p7', 'k4': 'p33', 'k5': 'p33', 'k6': 'p33', 'k7': 'p34', 'k8': 'p35', 'k9': 'p35', 'k10': 'p35',
+  # Banff days
+  'l2': 'p36', 'l3': 'p36', 'l4': 'p36', 'l5': 'p35', 'l1': 'p35',
+  'm1': 'p37', 'm2': 'p37', 'm3': 'p37', 'm4': 'p38',
+  'n1': 'p35', 'n2': 'p39', 'n3': 'p35', 'n4': 'p35', 'n5': 'p40', 'n6': 'p35',
+  'o1': 'p35', 'o2': 'p35', 'o3': 'p35',
+  'p1': 'p35', 'p2': 'p35', 'p3': 'p35', 'p4': 'p35',
+  'q1': 'p35', 'q2': 'p34', 'q3': 'p34', 'q4': 'p34',
+  'r1': 'p2', 'r2': 'p1',
   'c11z': 'p27', 'c11a': 'pb6', 'c11b': 'pb6', 'c11c': 'pb2', 'c11d': 'pb2', 'c11e': 'pb2', 'c11f': 'pb1', 'c11g': 'pb2', 'c11h': 'pb1',
   'c12a': 'pb2', 'c12a2': 'pb2', 'c12b': 'pb6', 'c12c': 'p12', 'c12d': 'p12', 'c12e': 'pb10', 'c12f': 'pb10', 'c12g': 'pb3', 'c12h': 'pb3',
   'c13a0': 'pb10', 'c13a': 'pb3', 'c13b': 'pb10', 'c13c': 'pb4', 'c13d': 'pb4', 'c13e': 'pb4', 'c13f': 'pb4', 'c13g': 'pb4',
-  'c14a': 'pb4', 'c14b': 'pb4', 'c14c': 'pb3', 'c14d': 'pb10', 'c14d2': 'pb8', 'c14d5': 'pb8', 'c14d6': 'pb8', 'c14d7': 'pb8', 'c14d8': 'pb8', 'c14d3': 'pb8', 'c14d4': 'pb3', 'c14e': 'pb3',
-  'c15k': 'pb8', 'c15p': 'pb16', 'c15m': 'pb8', 'c15l': 'pb8', 'c15a': 'pb10', 'c15f': 'pb13', 'c15g': 'pb3', 'c15h': 'pb14', 'c15i': 'pb3', 'c15j': 'pb3', 'c15n': 'pb10', 'c15b': 'pb8', 'c15c': 'pb9', 'c15e': 'pb15',
-  'c16a': 'pb10', 'c16b': 'pb10', 'c16b2': 'p12', 'c16c': 'p12', 'c16d': 'p7',
-}
+  'c14a': 'pb4', 'c14b': 'pb4', 'c14c': 'pb3', 'c14d': 'pb10', 'c14d2': 'pb8', 'c14d5': 'pb8', 'c14d6': 'pb8', 'c14d7': 'pb8', 'c14d8': 'pb8', 'c14d4': 'pb3',   'c15k': 'pb8', 'c15p': 'pb16', 'c15m': 'pb8', 'c15l': 'pb8', 'c15a': 'pb10', 'c15f': 'pb13', 'c15g': 'pb3', 'c15h': 'pb14', 'c15i': 'pb3', 'c15j': 'pb3', 'c15n': 'pb10', 'c15b': 'pb8', 'c15c': 'pb9', 'c15e': 'pb15',
+  'c16a': 'pb10', 'c16b': 'pb10', 'c16b2': 'p12', 'c16c': 'p12', }
 for d in days:
     for it in d['items']:
         if it['id'] in PLACE_OF: it['placeId'] = PLACE_OF[it['id']]
@@ -773,6 +797,30 @@ trip = dict(
   foodGuide=FOOD_GUIDE, staysGuide=STAYS_GUIDE, souvenirGuide=SOUVENIR_GUIDE, points=points, stays=stays, food=food, souvenirs=souvenirs, budget=budget, checklist=checklist, places=places, questions=questions,
 )
 # --- guards -----------------------------------------------------------------
+# An item id reused for a different purpose silently inherits the old map pin.
+# That is how 17 February ended up showing Melbourne and Brisbane on a day that
+# goes Tokyo to Calgary. These catch both halves of it.
+_live_items = {i['id'] for d in days for i in d['items']}
+_orphans = sorted(set(PLACE_OF) - _live_items)
+assert not _orphans, 'PLACE_OF maps ids that are no longer items: %s' % ', '.join(_orphans)
+
+_place = {pl['id']: pl for pl in places}
+_missing = sorted({v for v in PLACE_OF.values()} - set(_place))
+assert not _missing, 'PLACE_OF points at places that do not exist: %s' % ', '.join(_missing)
+
+# and no day may pin a place in the wrong country. Australia is lng > 100 like
+# Japan, so latitude is what separates them: Japan is northern, home is not.
+_is_japan = lambda q: (_place[q].get('lng') or 0) > 100 and (_place[q].get('lat') or 0) > 20
+_is_americas = lambda q: (_place[q].get('lng') or 0) < -50
+for _d in days:
+    _pins = {PLACE_OF[i['id']] for i in _d['items'] if i['id'] in PLACE_OF}
+    if _d['date'] < '2027-02-17':
+        _wrong = sorted(q for q in _pins if _is_americas(q))
+        assert not _wrong, '%s is still in Japan but pins %s' % (_d['date'], ', '.join(_wrong))
+    if _d['date'] > '2027-02-17':
+        _wrong = sorted(q for q in _pins if _is_japan(q))
+        assert not _wrong, '%s has left Japan but pins %s' % (_d['date'], ', '.join(_wrong))
+
 # The Osaka hotel is chosen in one place (stays) but the arrival, the USJ
 # morning, the knife stop and both Thursday departures are all written around
 # it. These catch the drift that causes: two hotels marked as the pick, or an

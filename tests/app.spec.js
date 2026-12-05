@@ -1110,3 +1110,41 @@ test.describe('Japan plus Banff', () => {
     expect(hits, 'personal data found in the public plan; it belongs in the vault').toEqual([]);
   });
 });
+
+test.describe('guides follow the plan variant', () => {
+  test('the Stays guide drops the Nozawa advice under Plan B and keeps it under Plan A', async ({ page }) => {
+    // The guides were rendered unfiltered, so Plan A's advice on how to find a
+    // room in a Japanese ski village stayed on the page after the skiing moved
+    // to Banff. Everything else on that page already respected the variant.
+    await boot(page, '#/stays');
+    await expect(page.locator('#main')).toContainText('Banff');
+    await expect(page.locator('#main')).not.toContainText('Booking.com looks empty');
+
+    // flip to Plan A and the old guidance should come back rather than be lost
+    await page.evaluate(() => {
+      const k = 't:japan:trip';
+      const t = JSON.parse(localStorage.getItem(k));
+      t.variants.active = 'ski';
+      localStorage.setItem(k, JSON.stringify(t));
+    });
+    await page.reload();
+    await expect(page.locator('#main')).toContainText('Booking.com looks empty');
+  });
+
+  test('no live guide entry still talks about a plan that was abandoned', async ({ page }) => {
+    await boot(page, '#/overview');
+    const stale = await page.evaluate(async () => {
+      const t = await (await fetch('/data/trip.json')).json();
+      const av = t.variants.active;
+      const live = (x) => !x.variant || x.variant === av;
+      const out = [];
+      for (const key of ['staysGuide', 'foodGuide', 'souvenirGuide']) {
+        for (const g of t[key] || []) {
+          if (live(g) && /Nozawa|Hakuba|Myoko|Iiyama/i.test(JSON.stringify(g))) out.push(`${key}: ${g.title}`);
+        }
+      }
+      return out;
+    });
+    expect(stale, 'these guide entries belong to the abandoned ski plan').toEqual([]);
+  });
+});

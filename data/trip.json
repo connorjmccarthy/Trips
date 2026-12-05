@@ -9,7 +9,7 @@
       "USD": 0.65,
       "CAD": 0.9439
     },
-    "updatedAt": "2026-12-05T01:32:05Z",
+    "updatedAt": "2026-12-05T01:59:31Z",
     "version": 1,
     "about": "Solo trip in two halves. JAPAN 8 to 17 Feb, Plan B (no skiing): Osaka, Koyasan, Takayama, Shirakawa-go and Hirayu Onsen, finishing with a night in Tokyo. CANADA 17 to 23 Feb: six nights in Banff with four ski days across Sunshine, Lake Louise and Norquay. Home Thu 25 Feb. All five flights booked: JQ815 and the Business Classic Reward out on 8 Feb, WestJet WS81 Narita to Calgary on the 17th, and American AA1973 plus AA7 home on points from the 23rd. The old QF80 to Melbourne was cancelled to make room for Canada.",
     "seedIds": {
@@ -169,7 +169,6 @@
         "s-b3"
       ],
       "budget": [
-        "bg2",
         "bg0",
         "bg20",
         "bg21",
@@ -2666,7 +2665,7 @@
     {
       "id": "d0225",
       "date": "2027-02-25",
-      "title": "Land Brisbane, drive home",
+      "title": "Land Brisbane, and home",
       "base": "Home",
       "notes": "Thursday morning, eighteen days after you left. Two countries, one volcano-free winter, and a knife in the bag.",
       "items": [
@@ -3055,7 +3054,7 @@
   "foodGuide": [
     {
       "title": "How to tell a place is happy to have you",
-      "body": "Green lights: a menu or prices visible outside, a ticket machine (ramen, soba, gyudon), plastic food models, a photo or English menu, a listing on Tabelog, staff who call “irasshaimase” when the door opens, and any yakiniku, okonomiyaki, udon or soba shop. Nozawa, Tenma, Fukushima, Tsuruhashi and Narai are all used to visitors; you are not intruding."
+      "body": "Green lights: a menu or prices visible outside, a ticket machine (ramen, soba, gyudon), plastic food models, a photo or English menu, a listing on Tabelog, staff who call “irasshaimase” when the door opens, and any yakiniku, okonomiyaki, udon or soba shop. Tenma, Fukushima, Tsuruhashi, Takayama and Ningyocho are all used to visitors; you are not intruding."
     },
     {
       "title": "When to bow out",
@@ -3075,27 +3074,41 @@
     },
     {
       "title": "Onsen and ryokan",
-      "body": "Shoes off at the genkan, slippers off on tatami. Ryokan dinner is at a set time; be there. In the bathhouses: wash sitting down before you get in, no towel in the water, no swimwear, quiet, no phones. Tattoos: Nozawa’s village bathhouses are relaxed but cover-up stickers are cheap insurance if you have visible ink."
+      "body": "Shoes off at the genkan, slippers off on tatami. Ryokan dinner is at a set time; be there. In the bathhouses: wash sitting down before you get in, no towel in the water, no swimwear, quiet, no phones. Tattoos: this is why Hirayu no Mori earns its place, because the private baths there are free to guests and nobody else is in them. The public forest baths are a separate question, so cover-up stickers are cheap insurance. Canada has no such rules at all."
     }
   ],
   "staysGuide": [
+    {
+      "title": "Where you actually sleep, in order",
+      "variant": "culture",
+      "body": "Nine beds across eighteen days. Osaka twice at the Monterey Grasmere, a temple room at Koyasan, Takayama twice at the Temple Hotel with two nights out in between at a Shirakawa-go farmhouse and Hirayu Onsen, one night in Tokyo at a Toyoko Inn in Hamacho, then six nights at Irwin’s Mountain Inn on Banff Avenue. Four of the Japanese nights are futon on tatami, which is the thing to read the next entry about. The two travelling nights, the 8th out and the 23rd home, you sleep on a plane or not at all."
+    },
+    {
+      "title": "Banff: what the package already covers",
+      "variant": "culture",
+      "body": "Irwin’s Mountain Inn, 429 Banff Avenue, six nights from 17 to 23 February, and it is paid. The SkiBig3 package also carries the 4-day lift ticket valid over 6 days, four days of Mid Performance ski and boot rental, BOTH airport transfers, and the Parks Canada pass, which is the one everybody expects to buy separately. So in Banff you are paying for food, the gondola, the hot springs and whatever you drink, and nothing else. The hotel is about 0.5 to 0.7 km from downtown, a seven minute walk, with a bus stop outside running into town and up to the hills. Your lift pass is delivered to the front desk about 24 hours before the first ski day and the name on it has to match the name on the room, so check it is there when you arrive rather than at eight the next morning."
+    },
     {
       "title": "Sleeping on a futon (four of your nights)",
       "body": "It is not the floor. A shikibuton is a thick cotton mattress on tatami, and tatami is woven rush over a springy base, so it gives. Firmer than a bed at home, nothing like boards. Back sleepers usually love it; side sleepers feel it in the shoulder and hip. The first night is the worst and most people have adjusted by the second. The fix everyone should know: ask at check-in for a second shikibuton and stack them. Almost every temple, ryokan and minshuku will do it free and without comment, because Japanese guests ask too. Say it at check-in, not at bedtime, because they lay the bedding out while you are at dinner. The other surprise is the pillow, often filled with buckwheat husks and both firm and crunchy. Ask for a soft one, or fold a towel. Your nights: Osaka is a Western bed; Koyasan (11th), Takayama (12th), Ootaya at Shirakawa-go (13th) and Takayama again (15th) are all futon; Hirayu on the 14th is a Japanese-Western room, so a bed. That is four futon nights, three of them back to back at the start, then the bed at Hirayu as a break. If the third night is telling on you, that is the one to ask for the extra shikibuton on."
     },
     {
+      "variant": "ski",
       "title": "Why Booking.com looks empty",
       "body": "Booking.com carries maybe a third of Nozawa’s beds, and Japanese inns often list only twin rooms at a 2-person price, which makes a solo search show “sold out” or silly prices. Peak weeks (this is one) also get released to Japanese sites first."
     },
     {
+      "variant": "ski",
       "title": "Where the rooms actually are",
       "body": "1. Rakuten Travel (travel.rakuten.com, English) and Jalan: search with 1 adult; they show single-occupancy plans with meals. 2. Email the inn directly in short simple English: dates, one person, one room, ask the price with breakfast. Most reply within a day. 3. Nozawa Holidays (nozawaholidays.com) manages a dozen lodges and will answer one email with everything that still has a solo room. 4. Stay Nozawa and nozawaonsen.ski run request forms that go to several properties at once."
     },
     {
+      "variant": "ski",
       "title": "What to ask for",
       "body": "“1 person, single occupancy, 11-16 Feb, private room, breakfast included if possible.” Expect a supplement of 20-30% over the per-person twin rate. Shared bathrooms are normal and fine: you will be in the village bathhouses anyway."
     },
     {
+      "variant": "ski",
       "title": "If it is truly full",
       "body": "Togari Onsen is 20 minutes by bus across the valley and much quieter and cheaper; sleep there and bus to Nozawa for skiing. Or switch base to Akakura Onsen (Myoko), where several ryokan take single bookings on Rakuten; only the Nagano end of the plan changes. Iiyama Station has very little lodging, so do not count on it."
     }
@@ -4137,15 +4150,6 @@
   ],
   "budget": [
     {
-      "id": "bg2",
-      "category": "Transport",
-      "label": "Fuel for whoever drives you, if you cover it",
-      "amount": 130,
-      "currency": "AUD",
-      "status": "idea",
-      "notes": "You are being dropped off on the 8th and picked up on the 25th, so there is no parking to pay for. What there is instead is somebody doing the Gympie to Brisbane run twice over, about 167 km each way and roughly four legs in total. Not your cost unless you make it one, which is why this sits as an idea rather than a plan. Filling their tank and buying lunch on the 25th is the decent thing and is what this figure is for."
-    },
-    {
       "id": "bg0",
       "category": "Flights",
       "label": "QF80 cancelled: the part of the fare Qantas kept",
@@ -4256,10 +4260,10 @@
     {
       "id": "ck2",
       "group": "Points and bookings",
-      "text": "Keep a free AwardFares alert on QF62 NRT→BNE and QF80 NRT→MEL for 16 Feb 2027 (Business especially)",
-      "due": "2026-09-20",
+      "text": "Award alerts: no longer needed, both flights are booked",
+      "due": "2026-10-01",
       "done": true,
-      "notes": "Seats are released in batches. The paid Sale fare cannot be upgraded, but a Business Classic Reward could replace it if one appears and the Sale fare’s cancellation terms make it worthwhile (Sale fares are usually non-refundable, so probably not)."
+      "notes": "This used to watch QF62 and QF80 for reward seats. Neither flight is in the trip any more: QF80 was cancelled on 5 December and the way home is now AA1973 plus AA7 out of Calgary, already booked on points. Kept ticked rather than deleted so the reasoning survives."
     },
     {
       "id": "ck3",
@@ -4279,7 +4283,7 @@
     {
       "id": "ck5",
       "group": "Points and bookings",
-      "text": "Book the flight home",
+      "text": "Book the flight home (done twice: QF80, then cancelled for the Calgary award)",
       "due": "2026-09-13",
       "done": true,
       "notes": "Done: QF80 + QF1256, Tue 16 Feb, paid Economy Sale fare, one booking. Add the booking reference to the Private vault, not here."
@@ -4295,10 +4299,10 @@
     {
       "id": "ck5b",
       "group": "Points and bookings",
-      "text": "Open Manage Booking for QF80 and try to add Economy Plus (extra legroom) with cash or points; pick seats on both flights",
-      "due": "2026-09-30",
+      "text": "Economy Plus on QF80: moot, the flight is cancelled",
+      "due": "2026-10-01",
       "done": true,
-      "notes": "Sale fares cannot be upgraded to Business with points, but the Economy Plus seat product is separate. If it is not offered on this fare, that is that."
+      "notes": "Was going to be the one remaining use of points on this trip. QF80 no longer exists, and the points went on the Calgary to Brisbane award instead, which is a far better use of them than extra legroom would have been."
     },
     {
       "id": "ck5c",
@@ -5122,6 +5126,7 @@
     },
     {
       "id": "q1",
+      "variant": "ski",
       "question": "Ski base: Nozawa Onsen, Myoko (Akakura Onsen) or Hakuba?",
       "why": "You said “south island”, which does not exist for skiing (Japan’s ski areas are on Hokkaido in the north and in the Nagano/Niigata mountains on the main island). Given Narita arrival + Osaka + a week, Nagano/Niigata is the only sensible region. Nozawa is the closest thing to Banff: a real village, walkable, hot springs, mountain rising straight off it, local food. It is also the most Australian of the villages and the busiest over the 11-14 Feb long weekend.",
       "options": [
@@ -5161,13 +5166,8 @@
     {
       "id": "q4",
       "question": "How to use the points for the flight home?",
-      "why": "Overtaken by events: QF62 had no reward seats, and QF80 + QF1256 was booked as a paid Economy Sale fare (¥92,570). Sale fares cannot be upgraded with points.",
-      "options": [
-        "Add Economy Plus extra legroom on QF80 in Manage Booking (cash or ~19,500 pts) if it is offered",
-        "Keep the ~164k points for the next trip"
-      ],
-      "recommendation": "Try Economy Plus; otherwise bank the points.",
-      "answer": "Booked cash Economy Sale on QF80 + QF1256.",
+      "why": "ANSWERED TWICE, because the answer changed when Canada went in. First time round QF62 had no reward seats and QF80 plus QF1256 was booked as a paid Economy Sale fare, which cannot be upgraded with points, so the points stayed in the bank. That turned out to be lucky. When the trip extended to Banff, QF80 was cancelled and the points went on the leg that was actually expensive: Calgary to Brisbane, booked as a Qantas Classic Reward for 56,800 points plus C$297.62 against roughly A$1,550 in cash. The Narita to Calgary leg was paid in cash instead, because the award routing for it ran through Los Angeles in 19 hours against a 10 hour nonstop, and the award taxes alone nearly matched the cash fare. Balance after all of it: 126,905.",
+      "answer": "Cash for Japan to Calgary, 56,800 points for Calgary to Brisbane. The expensive leg got the points.",
       "resolved": true
     },
     {
@@ -5185,24 +5185,15 @@
     {
       "id": "q6",
       "question": "Rent ski gear or bring your own?",
-      "why": "Rental in Nozawa is ~¥4,450-5,500 a day for skis, boots and poles, so 4 days is about A$165-200. Bringing skis means a 32 kg-allowance bag on the outbound (fine in Business) but hauling it through Tokyo Station, Osaka and two bus changes, plus the Shinkansen oversized-baggage rule.",
-      "options": [
-        "Rent everything in the village, bring only boots if you love yours (planned)",
-        "Bring skis and boots"
-      ],
-      "recommendation": "Rent. This trip has too many trains for a ski bag. Bring your own boots only if fit is a problem for you.",
-      "answer": "Rent in the village. The suitcase goes by courier and the itinerary has no room for a ski bag.",
+      "why": "Settled, and then settled again somewhere else. The skiing moved from Nozawa to Banff, and the SkiBig3 package already includes four days of Mid Performance ski and boot rental, so there is nothing to decide and nothing more to pay. Bringing your own skis across the Pacific was never going to survive nine days of Japanese trains, a courier-forwarded suitcase and two international sectors. BRING YOUR OWN goggles, gloves and ski socks, because rental versions of those three are consistently grim, and buy anything you are missing in Banff, where the outdoor shops are cheaper than Australia.",
+      "answer": "Rented, and already paid for inside the Banff package. Just bring goggles, gloves and socks.",
       "resolved": true
     },
     {
       "id": "q7",
-      "question": "Fly home Monday 15 or Tuesday 16 Feb?",
-      "why": "Decided: Tuesday 16. Monday becomes a full quiet ski day; the extra day costs about A$900 all-in.",
-      "options": [
-        "Tue 16: QF80 + QF1256 via Melbourne (booked)"
-      ],
-      "recommendation": "Done.",
-      "answer": "Tuesday 16 Feb, QF80 + QF1256 booked.",
+      "question": "When do you leave Japan?",
+      "why": "Asked three times and answered differently each time. It was Monday 15 or Tuesday 16 February, and Tuesday won because it bought a full quiet last day. Then Canada went in and moved it again: you now leave on WEDNESDAY 17 FEBRUARY on WS81 out of Narita Terminal 1 at 18:30, because the Banff package starts that day. The 16th became a night in Tokyo at Hamacho, which is the first time this trip has stopped in Tokyo rather than transiting it twice. The old Tuesday flight, QF80 to Melbourne, was cancelled on 5 December for a refund of ¥62,570 out of ¥92,570 paid.",
+      "answer": "Wednesday 17 February, on WS81 to Calgary. The 16th is a Tokyo night.",
       "resolved": true
     },
     {
@@ -5219,6 +5210,7 @@
     },
     {
       "id": "q10",
+      "variant": "ski",
       "question": "Give up Sunday’s skiing for Togakushi and Zenko-ji, or fly home Tuesday to keep three full ski days?",
       "why": "You asked for a rural day and said a ski day could go. Narai-juku is now built into Thursday’s travel day at no cost. Sunday is the worst ski day (long-weekend crowds), so it is the cheapest one to trade for Togakushi’s cedar avenue and Zenko-ji. That leaves Friday, Saturday and Monday morning on skis. Flying home Tuesday 16 instead would add a full quiet Monday on the slopes for about A$150 of lodging plus a day of leave.",
       "options": [
@@ -5232,6 +5224,7 @@
     },
     {
       "id": "q11",
+      "variant": "ski",
       "question": "Which rural stop, if you want a different one?",
       "why": "Alternatives to Togakushi from Nozawa: Obuse (30 min from Nagano by Nagaden train, chestnut sweets, the Hokusai museum, sake brewery, old streets; easy and flat) or a dawn visit to Zenko-ji’s o-asaji morning service. Shirakawa-go’s farmhouses are the postcard but are 4+ hours each way from Nozawa and heavily touristed; not worth it on this trip. Matsumoto castle is a city.",
       "options": [

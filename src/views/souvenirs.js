@@ -49,7 +49,7 @@ export function render(root, { store }) {
     ));
   }
 
-  const guide = t.souvenirGuide || [];
+  const guide = forVariant(t.souvenirGuide, activeVariant(t));
   if (guide.length) root.append(section('Getting it home', ...guide.map((g) => el('details', { class: 'acc' }, el('summary', {}, g.title), el('div', { class: 'acc-body prose' }, el('p', {}, g.body))))));
 
   if (!list.length) { root.append(empty('Nothing on the list yet', 'Add the first thing with the button above.')); return; }

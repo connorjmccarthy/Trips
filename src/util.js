@@ -132,6 +132,13 @@ export const tripHas = (t, feature) => t?.meta?.features?.[feature] !== false;
 // A trip can name its own categories (a beach holiday has no use for 'Ski').
 export const tripCategories = (t) => (t?.meta?.categories?.length ? t.meta.categories : CATEGORIES);
 
+// Items normally sort by their clock time. On a day that crosses the date line
+// the clock runs backwards: on 17 Feb 2027 the Narita departure at 18:30 comes
+// before the Calgary arrival at 12:35. Such an item carries `sortAt`, which is
+// where it belongs in the day's order, while `time` stays the true local time
+// at that place. Everything that lists a day's items must use this.
+export const itemOrder = (i) => i?.sortAt || i?.time || '99:99';
+
 // ---- Plan variants ----------------------------------------------------------
 // A trip can hold alternative plans (e.g. "ski" vs "no skiing"). Items, stays,
 // food, budget lines, checklist entries and places may carry `variant: '<id>'`;

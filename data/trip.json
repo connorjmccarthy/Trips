@@ -9,7 +9,7 @@
       "USD": 0.65,
       "CAD": 0.9439
     },
-    "updatedAt": "2026-12-05T02:06:27Z",
+    "updatedAt": "2026-12-06T08:47:10Z",
     "version": 1,
     "about": "Solo trip in two halves. JAPAN 8 to 17 Feb, Plan B (no skiing): Osaka, Koyasan, Takayama, Shirakawa-go and Hirayu Onsen, finishing with a night in Tokyo. CANADA 17 to 23 Feb: six nights in Banff with four ski days across Sunshine, Lake Louise and Norquay. Home Thu 25 Feb. All five flights booked: JQ815 and the Business Classic Reward out on 8 Feb, WestJet WS81 Narita to Calgary on the 17th, and American AA1973 plus AA7 home on points from the 23rd. The old QF80 to Melbourne was cancelled to make room for Canada.",
     "seedIds": {
@@ -2221,7 +2221,7 @@
       "date": "2027-02-17",
       "title": "Last Tokyo morning, then Japan → Canada",
       "base": "Banff",
-      "notes": "The day the trip changes countries. You leave Tokyo at lunchtime and land in Calgary before lunchtime, because the date line gives the day back. Nothing is rushed until Narita. TIMES ON THIS DAY ARE LOCAL AT EACH PLACE, as they are on the 8th, which is why the clock appears to run backwards: Narita at 18:30 comes before Calgary at 12:35 in real life, and the map of the day numbers its stops by clock time, so it lists them out of order. Read the list below rather than the map numbering on this one day.",
+      "notes": "The day the trip changes countries. You leave Tokyo at lunchtime and land in Calgary before lunchtime, because the date line gives the day back. Nothing is rushed until Narita. TIMES ON THIS DAY ARE LOCAL AT EACH PLACE, as they are on the 8th, so the clock appears to run backwards: you leave Narita at 18:30 and land in Calgary at 12:35 the same afternoon. The day is listed in the order things actually happen, not in clock order, which is why 12:35 sits below 18:30. Both times are true where you are standing.",
       "items": [
         {
           "id": "k1",
@@ -2299,6 +2299,7 @@
           "type": "note",
           "title": "Calgary: border, bag, and find the transfer",
           "status": "planned",
+          "sortAt": "19:00",
           "location": "YYC international arrivals",
           "endTime": "14:00",
           "notes": "Canadian border is usually quick on a primary inspection kiosk with an eTA. Allow 45 to 75 minutes for the hall and the bag. Your SkiBig3 package includes the arrival transfer to Banff, so find the Banff Airporter desk rather than a taxi. SIM: your Japan eSIM dies here, so have a Canada one installed and ready to switch on before you leave the terminal.",
@@ -2310,6 +2311,7 @@
           "type": "transfer",
           "title": "Calgary Airport → Banff",
           "status": "planned",
+          "sortAt": "20:00",
           "location": "Banff Airporter, included in the package",
           "endTime": "16:30",
           "notes": "About 1h45 along the Trans-Canada, flat prairie for the first hour and then the Rockies arrive all at once at Canmore, which is worth staying awake for. Included in the package, both ways.",
@@ -2321,6 +2323,7 @@
           "type": "stay",
           "title": "Check in at Irwin’s Mountain Inn",
           "status": "planned",
+          "sortAt": "21:00",
           "location": "429 Banff Avenue, Banff",
           "endTime": "17:15",
           "notes": "BOOKED as part of the SkiBig3 package, 17 to 23 Feb, standard room. About 0.5 to 0.7 km from downtown Banff, a seven minute walk, with a bus stop out the front running both into town and up to the hills. YOUR LIFT PASS SHOULD BE WAITING AT THE FRONT DESK: SkiBig3 delivers to the hotel about 24 hours before the first ski day, and the name on the pass has to match the name on the room. If it is not there, ring them tonight rather than at 8am tomorrow.",
@@ -2332,6 +2335,7 @@
           "type": "food",
           "title": "First dinner in Banff, and do not be ambitious",
           "status": "planned",
+          "sortAt": "22:00",
           "location": "Banff Avenue",
           "cost": 60,
           "currency": "CAD",

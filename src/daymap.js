@@ -1,4 +1,4 @@
-import { el, esc, fmtTime, sortBy } from './util.js';
+import { el, esc, fmtTime, sortBy, itemOrder } from './util.js';
 
 const KIND_ICON = { airport: '✈️', station: '🚉', town: '🏘️', resort: '⛷️', hotel: '🏨', park: '🎡', food: '🍜', other: '📍' };
 const KEY = 'jp27:daymap-open';
@@ -7,7 +7,7 @@ const KEY = 'jp27:daymap-open';
 export function dayMap(store, day, items, navigate) {
   const places = store.trip.places || [];
   const stops = [];
-  for (const it of sortBy(items, (i) => i.time || '99:99')) {
+  for (const it of sortBy(items, itemOrder)) {
     if (!it.placeId || it.status === 'skip') continue;
     const p = places.find((x) => x.id === it.placeId);
     if (!p || typeof p.lat !== 'number') continue;

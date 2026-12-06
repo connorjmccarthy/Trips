@@ -1,4 +1,4 @@
-import { el, fmtDate, fmtMoney, todayIso, daysBetween, sortBy, plural, uid, TYPES, fmtTime, activeVariant, variantList, dayView, forVariant, withoutMoney } from '../util.js';
+import { el, fmtDate, fmtMoney, todayIso, daysBetween, sortBy, plural, uid, TYPES, fmtTime, activeVariant, variantList, dayView, forVariant, withoutMoney , itemOrder } from '../util.js';
 import { section, pill, empty, sheet, form, toast, confirmDialog } from '../ui.js';
 import { budgetSummary } from './budget.js';
 import { neededPoints } from './flights.js';
@@ -76,7 +76,7 @@ export function render(root, { store, navigate }) {
   // Day preview
   const focusDay = phase === 'during' ? days.find((d) => d.date === today) : days[0];
   if (focusDay) {
-    const items = sortBy(focusDay.items || [], (i) => i.time || '99');
+    const items = sortBy(focusDay.items || [], itemOrder);
     root.append(section(phase === 'during' ? 'Today' : 'First day',
       el('div', { class: 'card clickable', onClick: () => navigate(phase === 'during' ? `go/${focusDay.date}` : `itinerary/${focusDay.date}`) },
         el('div', { class: 'card-title' }, `${fmtDate(focusDay.date)} · ${focusDay.title || ''}`),

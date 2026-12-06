@@ -1148,3 +1148,36 @@ test.describe('guides follow the plan variant', () => {
     expect(stale, 'these guide entries belong to the abandoned ski plan').toEqual([]);
   });
 });
+
+test.describe('the date-line day reads in order', () => {
+  test('17 Feb lists Japan before Canada even though the clock goes backwards', async ({ page }) => {
+    await boot(page, '#/itinerary');
+    await page.getByRole('tab', { name: /^Wed 17\b/ }).click();
+    const titles = await page.locator('#main .row-title, #main .go-card h4, #main li').allInnerTexts().catch(() => []);
+    const joined = (await page.locator('#main').innerText());
+    const iNarita = joined.indexOf('WS81');
+    const iCalgary = joined.indexOf('Calgary: border');
+    expect(iNarita, 'the Narita departure should be on the page').toBeGreaterThan(-1);
+    expect(iCalgary, 'the Calgary arrival should be on the page').toBeGreaterThan(-1);
+    expect(iCalgary, 'Calgary must come after the flight that gets you there').toBeGreaterThan(iNarita);
+  });
+
+  test('no day anywhere shows its times running backwards without saying so', async ({ page }) => {
+    await boot(page, '#/overview');
+    const bad = await page.evaluate(async () => {
+      const t = await (await fetch('/data/trip.json')).json();
+      const out = [];
+      for (const d of t.days) {
+        const seq = [...d.items].sort((a, b) => ((a.sortAt || a.time || '99:99') < (b.sortAt || b.time || '99:99') ? -1 : 1));
+        let high = '';
+        for (const it of seq) {
+          const tm = it.time || '';
+          if (tm && high && tm < high && !it.sortAt) out.push(`${d.date}: ${it.title}`);
+          if (tm > high) high = tm;
+        }
+      }
+      return out;
+    });
+    expect(bad, 'these items read out of order and carry no sortAt').toEqual([]);
+  });
+});

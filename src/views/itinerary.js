@@ -1,4 +1,4 @@
-import { el, fmtDate, fmtDow, fmtDayNum, fmtTime, fmtMoney, todayIso, TYPES, STATUSES, uid, sortBy, linkify, dateRange, activeVariant, variantList, variantOptions, dayView, tripRates, tripCurrencies, toAud } from '../util.js';
+import { el, fmtDate, fmtDow, fmtDayNum, fmtTime, fmtMoney, todayIso, TYPES, STATUSES, uid, sortBy, linkify, dateRange, activeVariant, variantList, variantOptions, dayView, tripRates, tripCurrencies, toAud , itemOrder } from '../util.js';
 import { sheet, form, toast, confirmDialog, pill, empty } from '../ui.js';
 import { dayMap } from '../daymap.js';
 
@@ -33,7 +33,7 @@ export function render(root, { store, params, navigate }) {
   requestAnimationFrame(() => { const c = strip.querySelector('.day-chip.active'); if (c) strip.scrollLeft = c.offsetLeft - strip.clientWidth / 2 + c.clientWidth / 2; });
   if (!day) { root.append(empty('No days yet', 'Set the trip dates in Settings to generate days.')); return; }
 
-  const items = sortBy(day.items || [], (i) => (i.time || '99:99'));
+  const items = sortBy(day.items || [], itemOrder);
   const dayHead = el('div', { class: 'day-header' },
     el('div', {},
       el('h3', { class: 'day-title' }, `${fmtDate(day.date)} · ${day.title || 'Untitled day'}`),

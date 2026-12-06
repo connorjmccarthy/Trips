@@ -1,6 +1,6 @@
 // "Go" mode: one full-screen card per stop for using the plan on the move.
 // Swipe sideways to move through the day, swipe up (or tap Done) to clear a card.
-import { el, mount, fmtDate, fmtDow, fmtDayNum, fmtTime, isoDate, TYPES, sortBy, linkify, activeVariant, dayView, forVariant } from '../util.js';
+import { el, mount, fmtDate, fmtDow, fmtDayNum, fmtTime, isoDate, TYPES, sortBy, linkify, activeVariant, dayView, forVariant , itemOrder } from '../util.js';
 import { toast } from '../ui.js';
 
 const deckIndex = {}; // remembered card position per day, so re-renders do not jump
@@ -67,7 +67,7 @@ export function render(root, { store, params, navigate }) {
   requestAnimationFrame(() => { const c = strip.querySelector('.day-chip.active'); if (c) strip.scrollLeft = c.offsetLeft - strip.clientWidth / 2 + c.clientWidth / 2; });
 
   // Cards: everything not skipped and not done, in time order; ideas go last.
-  const all = sortBy((day.items || []).filter((i) => i.status !== 'skip'), (i) => i.time || '99:99');
+  const all = sortBy((day.items || []).filter((i) => i.status !== 'skip'), itemOrder);
   const live = all.filter((i) => !i.done && i.status !== 'idea');
   const ideas = all.filter((i) => !i.done && i.status === 'idea');
   const done = all.filter((i) => i.done);

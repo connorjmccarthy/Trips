@@ -9,7 +9,7 @@
       "USD": 0.65,
       "CAD": 0.9439
     },
-    "updatedAt": "2026-12-06T08:47:10Z",
+    "updatedAt": "2026-12-09T23:26:14Z",
     "version": 1,
     "about": "Solo trip in two halves. JAPAN 8 to 17 Feb, Plan B (no skiing): Osaka, Koyasan, Takayama, Shirakawa-go and Hirayu Onsen, finishing with a night in Tokyo. CANADA 17 to 23 Feb: six nights in Banff with four ski days across Sunshine, Lake Louise and Norquay. Home Thu 25 Feb. All five flights booked: JQ815 and the Business Classic Reward out on 8 Feb, WestJet WS81 Narita to Calgary on the 17th, and American AA1973 plus AA7 home on points from the 23rd. The old QF80 to Melbourne was cancelled to make room for Canada.",
     "seedIds": {
@@ -46,6 +46,7 @@
         "ck6c",
         "ck8b",
         "ck8",
+        "ck36",
         "ck9",
         "ck10",
         "ck11",
@@ -277,10 +278,12 @@
         "c1",
         "c2",
         "c3",
+        "c6b",
         "c4",
         "c5",
+        "c5b",
         "c6",
-        "c6b",
+        "c6c",
         "c7",
         "c7b",
         "c7c",
@@ -530,7 +533,7 @@
       "date": "2027-02-09",
       "title": "Land, Yokohama for the engraving, then down to Osaka",
       "base": "Osaka",
-      "notes": "Yokohama is on the way, not a detour: the Narita Express runs through to it and every Nozomi stops at Shin-Yokohama, so you get off one stop late and back on one stop early. That buys you the camera engraving at Kanteibyo and a Chinatown lunch for about three hours, and the evening you actually care about, Harukoma and the gyoza, survives untouched. WHAT IT COSTS: the Nintendo OSAKA store at Daimaru Umeda, the Grenier pastry stop and the Nakazakicho lanes, because tonight was the only Umeda evening in the trip. The Nintendo loss is smaller than it looks, since you are inside Super Nintendo World all day tomorrow and its One-Up Factory sells most of the same things. IF THE ENGRAVER IS NOT THERE: eat in Chinatown anyway and carry on, or skip Yokohama entirely by staying on the N’EX to Tokyo, which puts you back on the original plan with the Umeda evening intact. Decide at Narita, not at Yokohama.",
+      "notes": "Yokohama is on the way, not a detour: the Narita Express runs through to it and every Nozomi stops at Shin-Yokohama, so you get off one stop late and back on one stop early. That buys you the camera engraving at Kanteibyo and a Chinatown lunch for about three hours, and the evening you actually care about, Harukoma and the gyoza, survives untouched. WHAT IT COSTS: the Nintendo OSAKA store at Daimaru Umeda, the Grenier pastry stop and the Nakazakicho lanes, because tonight was the only Umeda evening in the trip. The Nintendo loss is smaller than it looks, since you are inside Super Nintendo World tomorrow afternoon and its 1-UP Factory sells most of the same things. IF THE ENGRAVER IS NOT THERE: eat in Chinatown anyway and carry on, or skip Yokohama entirely by staying on the N’EX to Tokyo, which puts you back on the original plan with the Umeda evening intact. Decide at Narita, not at Yokohama.",
       "items": [
         {
           "id": "b1",
@@ -684,88 +687,114 @@
       "date": "2027-02-10",
       "title": "Universal Studios Japan and Super Nintendo World",
       "base": "Osaka",
-      "notes": "Wednesday is the calmest weekday in the window (Thursday is a public holiday, and the weekend follows). Buy the Studio Pass and an Express Pass that includes Super Nintendo World entry as soon as they go on sale for this date.",
+      "notes": "THE TICKETS ARE BOUGHT, and the Express Pass has rewritten the day. Super Nintendo World is a timed slot, 15:40 to 16:40, with Mario Kart sitting inside it at 15:40 to 16:10. So the park now runs the opposite way round from the old plan: the morning belongs to the rides the pass does not cover, and Nintendo World is the back half of the afternoon. Two things follow. The 07:00 dawn start is dead, because the thing it existed for, scrambling for a free area ticket in the app, is already in your pocket; you leave Namba at 08:05 instead. And the pass also carries Minion Mayhem, Harry Potter and the Forbidden Journey, and one of JAWS or Jurassic Park, all of them untimed, which makes them flexible filler to drop into any gap where a standby board looks ugly. Wednesday is still the calmest weekday in the window: Thursday is a public holiday and the weekend follows.",
       "items": [
         {
           "id": "c1",
-          "time": "07:00",
+          "time": "08:05",
           "type": "train",
           "title": "Walk to Osaka Namba, then train to Universal City",
           "status": "planned",
           "location": "Hotel → Osaka Namba (Hanshin Namba line, ~10 min through the station) → Nishikujo → JR Yumesaki line → Universal City",
-          "endTime": "07:40",
+          "endTime": "08:45",
           "cost": 390,
           "currency": "JPY",
-          "notes": "About 35 min door to gate: ten minutes walking the length of Namba station, nine on the Hanshin to Nishikujo, an easy cross-platform change, five on the JR to Universal City. Walk the station route once in daylight on the Tuesday so you are not reading signs at 7am. With the Express Pass you do not need this train: leave at 08:05 and be at the gate by 08:45.",
+          "notes": "About 35 min door to gate: ten minutes walking the length of Namba station, nine on the Hanshin to Nishikujo, an easy cross-platform change, five on the JR to Universal City. Walk the station route once in daylight on the Tuesday so you are not reading signs half asleep. This used to be a 07:00 departure spent fighting for a free Nintendo World slot. The Express Pass bought that slot, so the hour is yours.",
           "placeId": "p9"
         },
         {
           "id": "c2",
-          "time": "07:45",
+          "time": "08:45",
           "type": "note",
-          "title": "Be at the gates before official opening",
+          "title": "At the gates, with both tickets already saved to your phone",
           "status": "planned",
           "location": "USJ main entrance",
-          "notes": "Posted opening is usually 9:00-9:30 in February but the park regularly opens 30-60 min early. Being there by 7:45 matters if you are relying on the free timed-entry ticket. Log into the USJ app the night before and make sure the eSIM has data: the timed-entry ticket is app-only (since Jan 2026) and needs signal at the gate.",
+          "endTime": "09:00",
+          "notes": "Posted opening is usually 9:00-9:30 in February and the park often opens 30 to 60 minutes early, so 8:45 still buys you the cheap end of the standby queues. SCREENSHOT BOTH TICKETS BEFORE YOU LEAVE THE HOTEL. They are web tickets carrying printed QR codes rather than app tickets, and the ticket itself warns the page may not load on park wifi; a saved image scans just as well. The USJ app is still worth having, not for the tickets but for live wait times.",
           "placeId": "p9"
         },
         {
           "id": "c3",
-          "time": "08:30",
+          "time": "09:00",
           "type": "activity",
-          "title": "Enter USJ; claim Super Nintendo World timed entry in the app the second you are through the gate",
-          "status": "planned",
-          "location": "USJ",
+          "title": "In, and straight to the rides the Express Pass does not cover",
+          "status": "booked",
+          "location": "USJ: Jurassic Park and Hollywood areas",
+          "endTime": "11:30",
           "cost": 10900,
           "currency": "JPY",
-          "notes": "1-Day Studio Pass, date-priced (¥8,900 low season up to ¥11,800 peak in 2026; Feb 2027 not published yet). If you bought an Express Pass with area entry you already have a slot and can skip the scramble.",
-          "placeId": "p9"
-        },
-        {
-          "id": "c4",
-          "time": "09:30",
-          "type": "activity",
-          "title": "Super Nintendo World: Mario Kart, Yoshi’s Adventure, Donkey Kong Country",
-          "status": "planned",
-          "location": "Super Nintendo World",
-          "cost": 4800,
-          "currency": "JPY",
-          "notes": "The ¥4,800 is the Power-Up Band (optional but it is the whole point of the key challenges and Bowser Jr boss fight). Ride Mario Kart first, then Donkey Kong’s Mine Cart, then wander.",
-          "placeId": "p9"
-        },
-        {
-          "id": "c5",
-          "time": "12:30",
-          "type": "food",
-          "title": "Kinopio’s Cafe (Toad’s cafe)",
-          "status": "planned",
-          "location": "Super Nintendo World",
-          "cost": 2500,
-          "currency": "JPY",
-          "notes": "Reserve in the app on the day if slots show. Otherwise Yoshi’s Snack Island for a quick bite.",
-          "placeId": "p9"
-        },
-        {
-          "id": "c6",
-          "time": "14:00",
-          "type": "activity",
-          "title": "Rest of the park: Jurassic Park, Harry Potter area, Jaws",
-          "status": "planned",
-          "location": "USJ",
-          "endTime": "18:00",
-          "notes": "Single Rider lines are the solo traveller’s cheat code and are free. February weekdays historically close around 7pm, but leave at six: Universal City to Tsuruhashi is 35-40 min and today is already a fourteen-hour day. Front-load Nintendo World in the morning and you will have done the park by then. If you want the knife, leave at four instead and see the next item.",
+          "notes": "The ¥10,900 is the 1-Day Studio Pass, which is bought. The figure is still the estimate rather than what you actually paid, because the price is on the order confirmation and not on the ticket itself; correct it here once you check the card. The first two hours are the only genuinely cheap queues of the day, so spend them on the big standby rides: The Flying Dinosaur first, then Hollywood Dream. Single Rider lines are free, you are one person, and they routinely turn eighty minutes into twenty, so use them everywhere. Do NOT drift into Nintendo World now. Your entry is 15:40, and a free app slot, if any survive the morning, is a bonus rather than the plan.",
           "placeId": "p9"
         },
         {
           "id": "c6b",
-          "time": "16:35",
+          "time": "09:45",
           "type": "activity",
-          "title": "Knife at Doguyasuji (FALLBACK ONLY: the knife is now planned for Takayama)",
+          "title": "Knife at Doguyasuji (FALLBACK ONLY, and now a worse trade)",
           "status": "idea",
-          "location": "Sennichimae Doguyasuji arcade; Sennichimae line one stop to Nipponbashi then 3 min, or 13 min on foot from the hotel",
-          "endTime": "17:50",
-          "notes": "ONLY IF TAKAYAMA FALLS THROUGH, or if you are running Plan A and never get to Takayama at all. The knife is now planned for Mon 15 Feb at Konoha in the Takayama old town, which is a specialist shop in the prefecture that makes the things, with the suitcase waiting at the hotel the same afternoon. This stop costs you two hours of USJ and it is the only Osaka window, so it is worth knowing about rather than doing. Doguyasuji is a 150 m kitchenware arcade three minutes off Dotonbori, about 50 shops, and they trade 10:00 to 18:00. Tuesday evening is Umeda, tonight you do not reach Minami until 20:45, and on Thursday you leave at nine with the suitcase already couriered. So it is this, or no knife. The cost: two hours at the tail end of USJ, which with an Express Pass is the part you will have already done. Universal City to Namba is about 30 min via Nishikujo, so a 16:00 exit puts you in the arcade by about 16:40 with well over an hour to choose. Drop it at the hotel on the way to Tsuruhashi. See Souvenirs for what to buy and why it must be checked luggage.",
+          "location": "Sennichimae Doguyasuji arcade, 13 min on foot from the hotel, or one stop on the Sennichimae line to Nipponbashi",
+          "endTime": "12:15",
+          "notes": "ONLY IF TAKAYAMA FALLS THROUGH, and it REPLACES the 08:05 start and the whole morning in the park rather than interrupting it: you would not do both. The knife is planned for Mon 15 Feb at Konoha in the Takayama old town, a specialist shop in the prefecture that makes the things, with the suitcase waiting at the hotel the same afternoon. READ THIS BEFORE YOU USE IT, BECAUSE THE PRICE HAS GONE UP. This used to be a 16:00 exit from a park you had already finished. The Express Pass has made 15:40 the one appointment you cannot miss, so the only window left is the morning, and the morning is exactly the cheap-queue time you came early for. Run it from the hotel rather than doubling back: leave at 09:45, the arcade opens at 10:00, 150 m and about 50 kitchenware shops three minutes off Dotonbori, drop what you buy at the hotel, and you are through the USJ gate by about 12:15 having lost the standby headliners. Tuesday evening is Umeda, tonight is Tsuruhashi and Ura-Namba, and on Thursday you leave at nine with the suitcase already couriered, so there is no other Osaka slot. See Souvenirs for what to buy and why it must go in checked luggage.",
           "placeId": "p30"
+        },
+        {
+          "id": "c4",
+          "time": "11:30",
+          "type": "activity",
+          "title": "Cash in the untimed half of the Express Pass",
+          "status": "planned",
+          "location": "The Wizarding World of Harry Potter, Minion Park, Amity Village",
+          "endTime": "13:00",
+          "notes": "Three of the four Express rides have no time printed on them, so they are yours to spend whenever a standby board looks bad: Harry Potter and the Forbidden Journey, Despicable Me Minion Mayhem, and ONE of JAWS or Jurassic Park - The Ride. TAKE JAWS. Jurassic Park finishes with a 25 m drop that soaks you, this is February in Osaka, and you have a 15:40 appointment and a yakiniku dinner with no interest in doing either of them wet. Hogsmeade is worth the walk around even if the ride were not included.",
+          "placeId": "p9"
+        },
+        {
+          "id": "c5",
+          "time": "13:00",
+          "type": "food",
+          "title": "Lunch, and eat it outside Nintendo World",
+          "status": "planned",
+          "location": "Finnegan’s Bar & Grill in New York, or the Jurassic Park stands",
+          "endTime": "13:45",
+          "cost": 2500,
+          "currency": "JPY",
+          "notes": "A change from the old plan, and the Express Pass is the reason. Kinopio’s Cafe is inside the area and you do not get in until 15:40, so it is no longer a lunch: it is a late snack at about 16:30, paid for in Donkey Kong queue time, and usually reservation-only on the day. Eat properly now and let Yoshi’s Snack Island be the themed bite later.",
+          "placeId": "p9"
+        },
+        {
+          "id": "c5b",
+          "time": "13:45",
+          "type": "activity",
+          "title": "Mop up the park, and buy the Power-Up Band before the slot",
+          "status": "planned",
+          "location": "Hollywood, New York, Minion Park, and the cart in front of Super Star Plaza",
+          "endTime": "15:30",
+          "notes": "Whatever you missed this morning, plus a second go on the one you liked. The job to actually tick off is the Power-Up Band: the cart in front of Super Star Plaza is OUTSIDE the area, so buying it here means you are not spending slot minutes in the 1-UP Factory queue. Be standing at the Nintendo World entrance by 15:35.",
+          "placeId": "p9"
+        },
+        {
+          "id": "c6",
+          "time": "15:40",
+          "type": "activity",
+          "title": "SUPER NINTENDO WORLD: the slot, and Mario Kart inside it",
+          "status": "planned",
+          "location": "Super Nintendo World",
+          "endTime": "18:10",
+          "notes": "THE ONLY FIXED POINT IN THE DAY. The pass admits you between 15:40 and 16:40, and that window governs getting IN; once you are inside you can stay until the park closes. Mario Kart: Koopa’s Challenge is printed 15:40 to 16:10, which is only thirty minutes, so walk straight to it and do everything else afterwards. Then Yoshi’s Adventure and Donkey Kong’s Mine-Cart Madness on standby, neither of which the pass covers: late on a February Wednesday expect 30 to 60 minutes each rather than the two hours they hit in summer, and take one rather than both if the boards are bad. 1-UP Factory on the way out, and use a ride locker instead of carrying bags onto Mario Kart.",
+          "placeId": "p9"
+        },
+        {
+          "id": "c6c",
+          "time": "15:45",
+          "type": "activity",
+          "title": "Power-Up Band and the key challenges",
+          "status": "idea",
+          "location": "Super Nintendo World",
+          "endTime": "18:10",
+          "cost": 4900,
+          "currency": "JPY",
+          "notes": "Optional, and more marginal than it was. The band is what makes the key challenges and the Bowser Jr boss fight work, and afterwards it doubles as an amiibo on a Switch at home. But it is built for a long day in the area and you have about two and a half hours, so you will finish two or three challenges rather than the set. At ¥4,900 that is fair if you want the souvenir and will use it later, and poor value if you only want the game. Buy it at the Super Star Plaza cart before 15:40, not inside.",
+          "placeId": "p9"
         },
         {
           "id": "c7",
@@ -776,7 +805,7 @@
           "location": "Tsuruhashi, Korea Town: Yakiniku Tsuruhashi or one of the counters by the station",
           "cost": 5000,
           "currency": "JPY",
-          "notes": "Your beef tartare. Raw beef is only legal at licensed kitchens in Japan, so if yukke is on the menu it is the real thing: minced wagyu with egg yolk, sesame and soy. Order it first, then grilled cuts; aim to be done by about 20:30 for Dotonbori. Loop Line from Universal City, change at Nishikujo, 35-40 min. About 35 min from Universal City (Loop Line to Tsuruhashi). If USJ has flattened you, the fallback is an okonomiyaki counter near the hotel.",
+          "notes": "Your beef tartare. Raw beef is only legal at licensed kitchens in Japan, so if yukke is on the menu it is the real thing: minced wagyu with egg yolk, sesame and soy. Order it first, then grilled cuts. Leave Nintendo World at 18:10 for this: Universal City to Tsuruhashi is 35-40 min on the Loop Line changing at Nishikujo. If you are deep in a Mine-Cart queue at six, push dinner to 19:45 rather than bailing out, because the evening absorbs it: the hotel is a ten-minute walk from the Ura-Namba bars, so there is no last train to catch. Aim to be done about ninety minutes after you sit down. If USJ has flattened you, the fallback is an okonomiyaki counter near the hotel.",
           "placeId": "p20"
         },
         {
@@ -809,7 +838,7 @@
         "culture": {
           "title": "Universal Studios Japan and Super Nintendo World",
           "base": "Osaka",
-          "notes": "The one early-ish start in this plan, and only if you want it: without an Express Pass the free Super Nintendo World timed-entry ticket is gone minutes after opening, so the 07:00 start matters. With an Express Pass that includes area entry (recommended, ~¥12,800) you can leave at 08:05, be at the gate by 08:45 and lose nothing. Buy the pass when the date opens (~12 Dec) and sleep in."
+          "notes": "No early start any more. The Express Pass is bought and it carries Super Nintendo World area entry at 15:40-16:40, so the free timed-entry scramble that justified a 07:00 departure is gone: leave Namba at 08:05, gate by 08:45, and spend the morning on the standby rides the pass does not cover. Identical to Plan A on this day, down to the tickets. The two plans only part on the Thursday."
         }
       }
     },
@@ -3193,7 +3222,7 @@
     },
     {
       "title": "Getting it home, given how this trip is packed",
-      "body": "The suitcase leaves Osaka by courier on the morning of Wednesday the 11th and you do not see it again until Takayama on the 12th. So everything bought in Osaka, which is the USJ merch, the drugstore haul and Nintendo Osaka, has to be bought on the 9th or the 10th and packed that night. In Takayama the suitcase is in the hotel’s store room, which is better than it sounds: you have it on the night of the 12th and again from the Monday afternoon, so anything bought on those two days goes straight in. The only days you are genuinely carrying what you buy are the 13th and 14th, Shirakawa-go and Hirayu, which is why the knife is planned for the Monday and not the Saturday. Bottles go in the checked bag wrapped in clothing, in the middle, never against the shell. The knife must be checked. Leave a bit of space: you will buy more than you planned to."
+      "body": "The suitcase leaves Osaka by courier on the morning of Thursday the 11th and you do not see it again until Takayama on the 12th. So everything bought in Osaka, which is the USJ merch, the drugstore haul and Nintendo Osaka, has to be bought on the 9th or the 10th and packed that night. In Takayama the suitcase is in the hotel’s store room, which is better than it sounds: you have it on the night of the 12th and again from the Monday afternoon, so anything bought on those two days goes straight in. The only days you are genuinely carrying what you buy are the 13th and 14th, Shirakawa-go and Hirayu, which is why the knife is planned for the Monday and not the Saturday. Bottles go in the checked bag wrapped in clothing, in the middle, never against the shell. The knife must be checked. Leave a bit of space: you will buy more than you planned to."
     }
   ],
   "points": {
@@ -3913,7 +3942,7 @@
       "town": "USJ",
       "dish": "Kinopio’s Cafe",
       "where": "Super Nintendo World",
-      "why": "The one touristy meal that is worth it: themed, and you are already inside.",
+      "why": "The one touristy meal that is worth it: themed, and you are already inside. Mind the timing though: the Express Pass puts you in the area at 15:40, so on this trip it is a late snack rather than lunch, and it is usually reservation-only on the day.",
       "priceBand": "¥¥"
     },
     {
@@ -4092,7 +4121,7 @@
       "status": "planned",
       "where": "The cart in front of Super Star Plaza, or the 1-UP Factory shop inside Super Nintendo World",
       "why": "Half a ticket and half a souvenir. You need one to do the Key Challenges and collect the digital coins in the area, so it earns its keep on the day, and afterwards it works as an amiibo on a Switch at home. Six to choose from: Mario, Luigi, Peach, Daisy, Toad and Yoshi.",
-      "notes": "About ¥4,900, up from ¥3,800 a couple of years ago. Buy it first thing rather than on the way out, because the whole point is using it in the area. The Universal Studios Store will engrave it.",
+      "notes": "About ¥4,900, up from ¥3,800 a couple of years ago. BUY IT AT THE SUPER STAR PLAZA CART, which is outside the area, at some point before your 15:40 slot. The 1-UP Factory alternative is inside Nintendo World, and the Express Pass puts you in there at 15:40 for about two and a half hours, so every minute in a shop queue is a minute off Mine-Cart Madness. Worth knowing the shorter the stay, the weaker the case for the band at all: it is built for a long day of key challenges, and you will finish two or three. The Universal Studios Store will engrave it.",
       "url": "https://www.usj.co.jp/web/en/us/attractions/power-up-band-key-challenges"
     },
     {
@@ -4103,7 +4132,7 @@
       "status": "idea",
       "where": "1-UP Factory, inside Super Nintendo World",
       "why": "This is the shop whose stock you cannot get anywhere else, including at Nintendo Osaka. Question blocks, 1-UP mushroom tins, Bowser and Toad things, the area-branded apparel. If you want a Nintendo souvenir that says USJ rather than just Nintendo, it is here.",
-      "notes": "Wed 10 Feb. Use a ride locker rather than carrying bags onto Mario Kart, and remember the shops near the entrance stay open after the rides stop."
+      "notes": "Wed 10 Feb, and you are only inside the area from 15:40, so do the shop on the way out rather than on the way in. Use a ride locker rather than carrying bags onto Mario Kart, and remember the shops near the park entrance stay open after the rides stop."
     },
     {
       "id": "sv10",
@@ -4122,7 +4151,7 @@
       "status": "planned",
       "where": "Konoha (是ノ刃), 115 Shimo-Sannomachi in the Takayama old town. 10:00-16:00, closed Tue and Wed. Planned for Mon 15 Feb at 13:00",
       "why": "The single best thing most people bring back from Japan, and Takayama turns out to be a better place to buy it than Osaka. Gifu is Seki, 800 years of blade forging and the source of most of Japan’s good stainless gyuto and santoku, so you are buying in the prefecture that makes them. Konoha is a specialist rather than a souvenir shop: Seki, Sakai, Echizen, Tsubame-Sanjo, Miki and Tosa on the shelves, sharpening and re-handling in the back, a couple who will talk you through the steel in English, and tax free. A gyuto or santoku runs ¥8,000 to ¥25,000 and will outlive you.",
-      "notes": "THE TIMING IS THE WHOLE ARGUMENT. In Osaka the only window was leaving Universal two hours early on the Wednesday, because Doguyasuji shuts at 18:00 and the suitcase is couriered away on the Thursday. In Takayama it costs nothing: the suitcase comes back to the hotel on the Monday afternoon, so you buy at 13:00 and pack it that evening. Two things to do first: check @konoha.hidatakayama on Instagram in the week before, because winter hours in the old town move around, and know that Monday 15 Feb is not one of their closed days (Tue and Wed are). If it is shut, the Osaka fallback is still in the plan for Wed 10 Feb. MUST go in the checked bag. A knife in hand luggage gets confiscated at Kansai or Narita and nobody will post it on for you. Buy it in Osaka before the 11th so it rides in the suitcase with the courier. If you have never used a carbon-steel knife, buy stainless: carbon rusts if you leave it wet and most people do."
+      "notes": "THE TIMING IS THE WHOLE ARGUMENT. In Osaka the only window used to be leaving Universal two hours early on the Wednesday, because Doguyasuji shuts at 18:00 and the suitcase is couriered away on the Thursday. The Express Pass has since closed even that: Super Nintendo World is a fixed 15:40 slot now, so the Osaka fallback has moved to the morning of the 10th and costs you the cheap queues instead of a tail end you had already finished. In Takayama it costs nothing: the suitcase comes back to the hotel on the Monday afternoon, so you buy at 13:00 and pack it that evening. Two things to do first: check @konoha.hidatakayama on Instagram in the week before, because winter hours in the old town move around, and know that Monday 15 Feb is not one of their closed days (Tue and Wed are). If it is shut, the Osaka fallback is still in the plan for Wed 10 Feb, but read what it now costs before you take it. MUST go in the checked bag. A knife in hand luggage gets confiscated at Kansai or Narita and nobody will post it on for you. Buy it in Osaka before the 11th so it rides in the suitcase with the courier. If you have never used a carbon-steel knife, buy stainless: carbon rusts if you leave it wet and most people do."
     },
     {
       "id": "sv13",
@@ -4298,11 +4327,12 @@
     {
       "id": "bg8",
       "category": "Activities",
-      "label": "USJ Express Pass 4 with Super Nintendo World entry (optional but recommended)",
-      "amount": 12800,
+      "label": "USJ Express Pass 4: Race & JAWS (bought)",
+      "amount": 14800,
       "currency": "JPY",
-      "status": "estimate",
-      "notes": "Nintendo-inclusive Express Pass 4 variants (e.g. “Mine Cart & Jaws”) were ~¥12,800 in 2026; Express Pass 7 ¥17,800-21,800. Names change every season: buy any Express Pass whose description includes “Super Nintendo World Area Entry” (ideally with Mario Kart and Mine-Cart Madness). Sells out on popular dates."
+      "status": "booked",
+      "paid": true,
+      "notes": "BOUGHT, ¥14,800, for Wed 10 Feb. The ticket lists Super Nintendo World area entry 15:40-16:40, Mario Kart: Koopa’s Challenge 15:40-16:10, Despicable Me Minion Mayhem, Harry Potter and the Forbidden Journey, and one of JAWS or Jurassic Park - The Ride. Sold through usjticketing.com, the Official Web Ticket Store operated by JTRWeb Ltd. The 1-Day Studio Pass is a separate ticket and is counted on the itinerary for the 10th, not here. Inquiry numbers belong in the Private vault."
     }
   ],
   "checklist": [
@@ -4391,9 +4421,17 @@
     {
       "id": "ck8",
       "group": "Points and bookings",
-      "text": "Buy USJ 1-Day Studio Pass + Express Pass 4 with Super Nintendo World entry for Wed 10 Feb (dates open 60 days ahead, so ~12 Dec 2026)",
+      "text": "Buy the USJ Studio Pass and an Express Pass with Super Nintendo World entry for Wed 10 Feb",
       "due": "2026-12-12",
-      "notes": "Official USJ site or Klook (official partner; Klook lets you move the date within 90 days in the same price tier). Buy the day it opens. Create the USJ app account now: since Jan 2026 the app is mandatory for timed-entry tickets."
+      "done": true,
+      "notes": "DONE, bought through usjticketing.com, the Official Web Ticket Store operated by JTRWeb Ltd. 1-Day Studio Pass Adult, plus Universal Express Pass 4: Race & JAWS at ¥14,800. All three things worth checking on the e-ticket check out: it carries a real QR code rather than a barcode, the Date of Entry reads 2027/02/10 (Wed.), and the attractions list names SUPER NINTENDO WORLD 15:40-16:40 outright, so area entry is included and the dawn scramble is off. Note it is a web ticket, not an app ticket, which is why ck36 exists. Inquiry numbers belong in the Private vault, not here."
+    },
+    {
+      "id": "ck36",
+      "group": "Before you go",
+      "text": "Screenshot the two USJ e-tickets to your phone, and decide JAWS or Jurassic Park",
+      "due": "2027-01-31",
+      "notes": "The tickets are web pages rather than app tickets, and the ticket itself warns the screen may not load on park wifi, so save both as images somewhere you can find without signal. They cannot be refunded, reissued or replaced if lost, so do not bet on an email link surviving two months. The Express Pass also carries one decision, printed as CHOICE A: JAWS or Jurassic Park - The Ride, made at the attraction rather than in advance. Take JAWS. Jurassic Park ends in a 25 m drop that soaks you and it is February."
     },
     {
       "id": "ck9",
@@ -4535,8 +4573,9 @@
     {
       "id": "ck19",
       "group": "In Japan",
-      "text": "USJ: through the gate, open the app, claim Super Nintendo World timed entry within seconds (or use the Express Pass slot)",
-      "due": "2027-02-10"
+      "text": "USJ: Super Nintendo World entry is 15:40-16:40 and Mario Kart is 15:40-16:10, so be at the area gate by 15:35",
+      "due": "2027-02-10",
+      "notes": "The Express Pass holds the slot, so there is nothing to race for in the app at opening. Open it anyway for live wait times. If a free area ticket happens to be going spare in the morning it costs nothing to look, but a second, earlier entry is not guaranteed and is not worth queueing for."
     },
     {
       "id": "ck20",
@@ -5385,20 +5424,20 @@
     {
       "id": "q9",
       "question": "Rough budget ceiling?",
-      "why": "The plan currently totals roughly A$2,700-3,300 in cash on top of points, depending on Osaka hotel and the Express Pass. Knowing your ceiling decides whether to trade the ryokan half-board for a minshuku, and whether the Express Pass stays in.",
+      "why": "The plan currently totals roughly A$2,700-3,300 in cash on top of points, and now depends mostly on the Osaka hotel. The Express Pass half of this question has answered itself: it is bought, at ¥14,800. Knowing your ceiling decides whether to trade the ryokan half-board for a minshuku.",
       "options": [
-        "Under A$2,500: minshuku, skip Express Pass, Jetstar home",
+        "Under A$2,500: minshuku rather than ryokan, Jetstar home",
         "A$2,500-3,500: as planned",
         "Over A$3,500: ryokan with dinner every night, Business home if available"
       ],
-      "recommendation": "As planned. The Express Pass is the one “splurge” that buys back a whole day.",
+      "recommendation": "As planned. The Express Pass was the one “splurge” that buys back a whole day, and it is already paid for.",
       "answer": "",
       "resolved": true
     },
     {
       "id": "q14",
       "question": "Yokohama Chinatown on the way in, for the camera engraving?",
-      "why": "THE SHORT ANSWER IS YES, AND IT COSTS LESS THAN IT LOOKS, because Yokohama is on your route rather than a detour. TWO FACTS MAKE IT WORK. The Narita Express splits at Tokyo and the rear cars run on to Yokohama, so you stay on instead of getting off. And every Nozomi stops at Shin-Yokohama, so you rejoin the Shinkansen there, which is about 18 minutes shorter than starting from Tokyo Station. You are getting off one stop later and back on one stop earlier, not doubling back. THE DAY, IF YOU TAKE IT: land 07:50 and clear the border by about 09:15 on your Visit Japan Web QR; N’EX at 09:45 through to Yokohama, about 11:20; suitcase into a coin locker at Yokohama Station; Minatomirai Line to Motomachi-Chukagai and walk to Kanteibyo for about 12:00; engraved and back on the street by 12:30; lunch in Chinatown, which beats a station bento by a distance; Shin-Yokohama about 14:10, Nozomi about 14:30, Shin-Osaka about 16:40, hotel about 17:10. Harukoma at 18:00 and Gyoza Club Rock Lee at 18:30 both survive untouched. WHAT IT COSTS YOU: the Nintendo OSAKA store, Grenier and the Nakazakicho and Tenma wander. That matters more than it looks, because Tuesday evening is your ONLY Umeda evening. Wednesday is USJ from 08:30 and ends in Tsuruhashi and the Ura-Namba bars, and Thursday you are on the Nankai to Koyasan at 10:00. So the Nintendo store is gone rather than moved. THE SHOP: Ding Zuyin, hand engraver, ground floor of the Yokohama Bazaar building at 166 Yamashita-cho, directly across from Kanteibyo on Kanteibyo-dori. Fifteen to twenty minutes, done in front of you, no drop-off. He engraves cameras, phones and knives. Reported prices range from ¥6,000 to ¥10,000, so budget ¥10,000, about A$90. CLOSED WEDNESDAYS: the 9th is a Tuesday so you are fine, and the 10th would have been useless anyway because that is USJ. Building hours are 11:00 to 19:30, so arriving at noon is just after opening. THE CAVEATS, HONESTLY. Everything above comes from social media posts rather than an official source; there is no website and no booking system, and it is one man at a kiosk, so confirm he is there before you build a day around it. It fails safe, though: if QF49 lands late you stay on the N’EX to Tokyo and carry on exactly as planned, having lost nothing but the idea. And it is permanent, on a camera you will own for years, decided after about thirty hours awake, so know what you want engraved before you land. WHY NOT THE 16TH, which would be the better story since the trip would already be on the camera: you could leave the Nozomi at Shin-Yokohama at 14:37 instead of Tokyo at 14:55, but Yokohama to Narita is about ninety minutes, QF80 check-in closes at 18:20 and the tax-free refund has to happen first. There is no slack and the failure mode is missing the flight home.",
+      "why": "THE SHORT ANSWER IS YES, AND IT COSTS LESS THAN IT LOOKS, because Yokohama is on your route rather than a detour. TWO FACTS MAKE IT WORK. The Narita Express splits at Tokyo and the rear cars run on to Yokohama, so you stay on instead of getting off. And every Nozomi stops at Shin-Yokohama, so you rejoin the Shinkansen there, which is about 18 minutes shorter than starting from Tokyo Station. You are getting off one stop later and back on one stop earlier, not doubling back. THE DAY, IF YOU TAKE IT: land 07:50 and clear the border by about 09:15 on your Visit Japan Web QR; N’EX at 09:45 through to Yokohama, about 11:20; suitcase into a coin locker at Yokohama Station; Minatomirai Line to Motomachi-Chukagai and walk to Kanteibyo for about 12:00; engraved and back on the street by 12:30; lunch in Chinatown, which beats a station bento by a distance; Shin-Yokohama about 14:10, Nozomi about 14:30, Shin-Osaka about 16:40, hotel about 17:10. Harukoma at 18:00 and Gyoza Club Rock Lee at 18:30 both survive untouched. WHAT IT COSTS YOU: the Nintendo OSAKA store, Grenier and the Nakazakicho and Tenma wander. That matters more than it looks, because Tuesday evening is your ONLY Umeda evening. Wednesday is USJ from 09:00 and ends in Tsuruhashi and the Ura-Namba bars, and Thursday you are on the Nankai to Koyasan at 10:00. So the Nintendo store is gone rather than moved. THE SHOP: Ding Zuyin, hand engraver, ground floor of the Yokohama Bazaar building at 166 Yamashita-cho, directly across from Kanteibyo on Kanteibyo-dori. Fifteen to twenty minutes, done in front of you, no drop-off. He engraves cameras, phones and knives. Reported prices range from ¥6,000 to ¥10,000, so budget ¥10,000, about A$90. CLOSED WEDNESDAYS: the 9th is a Tuesday so you are fine, and the 10th would have been useless anyway because that is USJ. Building hours are 11:00 to 19:30, so arriving at noon is just after opening. THE CAVEATS, HONESTLY. Everything above comes from social media posts rather than an official source; there is no website and no booking system, and it is one man at a kiosk, so confirm he is there before you build a day around it. It fails safe, though: if QF49 lands late you stay on the N’EX to Tokyo and carry on exactly as planned, having lost nothing but the idea. And it is permanent, on a camera you will own for years, decided after about thirty hours awake, so know what you want engraved before you land. WHY NOT THE 16TH, which would be the better story since the trip would already be on the camera: you could leave the Nozomi at Shin-Yokohama at 14:37 instead of Tokyo at 14:55, but Yokohama to Narita is about ninety minutes, QF80 check-in closes at 18:20 and the tax-free refund has to happen first. There is no slack and the failure mode is missing the flight home.",
       "options": [
         "Tuesday 9 Feb on the way in, and lose the Nintendo store and Grenier",
         "Skip it and keep the Umeda evening as planned",

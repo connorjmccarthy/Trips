@@ -799,7 +799,7 @@ test.describe('what has actually been paid', () => {
         ordered: paid <= booked && booked <= total,
       };
     });
-    expect(r.paid).toBeCloseTo(4271.84, 2);   // every paid thing, Japan and Canada
+    expect(r.paid).toBeCloseTo(4405.90, 2);   // every paid thing, Japan and Canada
     expect(r.qf80).toBe(0);            // QF80 was cancelled on 5 Dec; it must be gone
     expect(r.ws81).toBe(1);            // and WS81 counted exactly once
     expect(r.paidNotBooked).toBe(0);   // paying for something implies booking it
@@ -1179,5 +1179,81 @@ test.describe('the date-line day reads in order', () => {
       return out;
     });
     expect(bad, 'these items read out of order and carry no sortAt').toEqual([]);
+  });
+});
+
+test.describe('the USJ tickets, and the day they rewrote', () => {
+  test('both tickets are recorded, and only the one with a price on it counts as paid', async ({ page }) => {
+    await boot(page, '#/budget');
+    const r = await page.evaluate(async () => {
+      const t = await (await fetch('/data/trip.json')).json();
+      const pass = (t.budget || []).find((b) => /Express Pass/i.test(b.label));
+      const day = t.days.find((d) => d.date === '2027-02-10');
+      const studio = day.items.find((i) => /Studio Pass/i.test(i.notes || ''));
+      const ck8 = (t.checklist || []).find((c) => c.id === 'ck8');
+      const ck36 = (t.checklist || []).find((c) => c.id === 'ck36');
+      return {
+        passAmount: pass?.amount, passCurrency: pass?.currency,
+        passBooked: pass?.status === 'booked', passPaid: !!pass?.paid,
+        // the Studio Pass price is an estimate, so it must NOT inflate the card total
+        studioBooked: studio?.status === 'booked', studioPaid: !!studio?.paid,
+        ck8done: !!ck8?.done, ck36: !!ck36,
+      };
+    });
+    expect(r.passAmount).toBe(14800);
+    expect(r.passCurrency).toBe('JPY');
+    expect(r.passBooked).toBe(true);
+    expect(r.passPaid).toBe(true);
+    expect(r.studioBooked).toBe(true);
+    expect(r.studioPaid, 'the Studio Pass price is still a guess, so it cannot be "paid"').toBe(false);
+    expect(r.ck8done).toBe(true);
+    expect(r.ck36, 'saving the e-tickets offline is its own to-do').toBe(true);
+  });
+
+  test('the 15:40 slot drives the day: no dawn start, nothing scrambling for a free ticket', async ({ page }) => {
+    await boot(page, '#/itinerary');
+    const r = await page.evaluate(async () => {
+      const t = await (await fetch('/data/trip.json')).json();
+      const day = t.days.find((d) => d.date === '2027-02-10');
+      const text = day.items.map((i) => `${i.title} ${i.notes || ''}`).join(' | ');
+      const times = day.items.map((i) => i.sortAt || i.time).filter(Boolean);
+      const snw = day.items.find((i) => /SUPER NINTENDO WORLD/.test(i.title));
+      return {
+        first: times[0],
+        ordered: times.every((v, k) => k === 0 || v >= times[k - 1]),
+        snwTime: snw?.time,
+        // the old plan told him to race the app at the gate; that advice is gone
+        stillScrambling: /claim Super Nintendo World timed entry|within seconds/i.test(text),
+        dawn: day.items.some((i) => (i.sortAt || i.time) < '08:00'),
+        jaws: /TAKE JAWS/.test(text),
+      };
+    });
+    expect(r.first).toBe('08:05');
+    expect(r.ordered, 'the day must read top to bottom').toBe(true);
+    expect(r.snwTime).toBe('15:40');
+    expect(r.stillScrambling).toBe(false);
+    expect(r.dawn).toBe(false);
+    expect(r.jaws, 'February plus a 25 m soaking is a decision worth printing').toBe(true);
+  });
+
+  test('no ticket reference numbers reach the public repo', async ({ page }) => {
+    await boot(page, '#/overview');
+    const leaks = await page.evaluate(async () => {
+      const raw = await (await fetch('/data/trip.json')).text();
+      return [/\bUSJ-[A-Z0-9]{6,}\b/, /\bP:\d{4}\.\d+\.\d{6}\.\d{4}\b/]
+        .filter((re) => re.test(raw)).map(String);
+    });
+    expect(leaks).toEqual([]);
+  });
+
+  test('the Plan page shows Wednesday built around the afternoon slot', async ({ page }) => {
+    await boot(page, '#/itinerary');
+    // the Plan page is a day-tab view that opens on the 8th, so select the 10th
+    await page.getByRole('tab', { name: /^Wed 10\b/ }).click();
+    const main = page.locator('#main');
+    await expect(main).toContainText('SUPER NINTENDO WORLD');
+    await expect(main).toContainText('15:40');
+    // and the dawn start is gone from the page a reader actually looks at
+    await expect(main).toContainText('08:05');
   });
 });
